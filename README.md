@@ -8,6 +8,10 @@ The company, customers and comments are all made up. No real person's data is us
 
 **[Try the online demo](https://salvamtzromo.github.io/customer-voice/)**. It uses a saved copy of the data, so you can click everything and nothing is really sent.
 
+[![Watch the 45 second video](images/video.png)](https://salvamtzromo.github.io/customer-voice/video.mp4)
+
+The app part of the video replays saved data. The email and the Salesforce case are from the real run.
+
 ![The dashboard says to fix setup first: 58% of customers who complained about it canceled, against 4% with no complaints](images/dashboard.png)
 
 ## What it does
