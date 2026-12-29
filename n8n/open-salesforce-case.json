@@ -1,0 +1,113 @@
+{
+  "name": "Open Salesforce case",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "new-case",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "id": "6a9e8a42-e4f6-4208-bed9-d46822453af6",
+      "name": "Webhook",
+      "webhookId": "dadf3e11-16ed-4947-80be-f2805e8d89ed"
+    },
+    {
+      "parameters": {
+        "resource": "contact",
+        "operation": "upsert",
+        "externalId": "Email",
+        "externalIdValue": "={{ $json.body.email }}",
+        "lastname": "={{ $json.body.last_name }}",
+        "additionalFields": {
+          "firstName": "={{ $json.body.first_name }}",
+          "phone": "={{ $json.body.phone }}"
+        }
+      },
+      "type": "n8n-nodes-base.salesforce",
+      "typeVersion": 1.2,
+      "position": [
+        224,
+        0
+      ],
+      "id": "3408a314-82be-42ec-a16a-e3b9f98ce70e",
+      "name": "Create or update a contact",
+      "credentials": {
+        "salesforceOAuth2Api": {
+          "id": "3rs3BVD7QCfhkQzI",
+          "name": "Salesforce account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "case",
+        "type": "Other",
+        "additionalFields": {
+          "contactId": "={{ $json.id }}",
+          "description": "={{ $('Webhook').item.json.body.body + \"\\n\\nThe customer wrote: \" + $('Webhook').item.json.body.complaint + \"\\n\\nCompany: \" + $('Webhook').item.json.body.company }}",
+          "priority": "={{ $('Webhook').item.json.body.priority }}",
+          "subject": "=[{{ $('Webhook').item.json.body.team }}] {{ $('Webhook').item.json.body.subject }}"
+        }
+      },
+      "type": "n8n-nodes-base.salesforce",
+      "typeVersion": 1.2,
+      "position": [
+        448,
+        0
+      ],
+      "id": "c6a257b5-a41a-4cd2-87c5-671538ca349d",
+      "name": "Create a case",
+      "credentials": {
+        "salesforceOAuth2Api": {
+          "id": "3rs3BVD7QCfhkQzI",
+          "name": "Salesforce account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Create or update a contact",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create or update a contact": {
+      "main": [
+        [
+          {
+            "node": "Create a case",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "0b499f67-9f65-41f4-9a00-3bb7d3856a00",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "740550469d808756bc3efaa85f4733b9e9792beed1772b0f5060709ca3783786"
+  },
+  "nodeGroups": [],
+  "id": "y6cJ1AmCcEAp3EFE",
+  "tags": []
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Send approved messages",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "approved-message",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "id": "bf0f5bfc-75fc-4148-a8ff-8db8021c156a",
+      "name": "Webhook",
+      "webhookId": "85f7b930-fb79-4a04-a426-0264b993daf2"
+    },
+    {
+      "parameters": {
+        "fromEmail": "you@example.com",
+        "toEmail": "you@example.com",
+        "subject": "=[Demo] {{ $json.body.subject }}",
+        "emailFormat": "text",
+        "text": "={{ $json.body.kind }}\nThis would go to: {{ $json.body.to_name }} ({{ $json.body.to_email }})\n\n{{ $json.body.body }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        224,
+        0
+      ],
+      "id": "5104abfd-aef0-40cc-9ef1-f90120d333c1",
+      "name": "Send an Email",
+      "webhookId": "ade0998e-81c4-4d54-8b48-f93e9262793f",
+      "credentials": {
+        "smtp": {
+          "id": "KBSz5l1qgGj8XXBA",
+          "name": "SMTP account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Send an Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "65f4a711-da8f-4044-8f71-42f3e8914c7c",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "740550469d808756bc3efaa85f4733b9e9792beed1772b0f5060709ca3783786"
+  },
+  "nodeGroups": [],
+  "id": "0B8aI16QXT9HZq5e",
+  "tags": []
+}

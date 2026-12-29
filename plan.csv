@@ -1,0 +1,972 @@
+comment_id,customer_id,business_name,source,language,comment_date,topics,feelings
+1,1,Bayside Plumbing,support,English,2026-01-31,Connections,negative
+2,1,Bayside Plumbing,support,English,2025-09-06,Speed; Price and billing,negative; negative
+3,2,Gulf Coast Pet Care,review,English,2026-11-24,Speed,neutral
+4,2,Gulf Coast Pet Care,support,English,2026-08-22,Bugs,negative
+5,3,Ana's Pet Care,support,English,2025-09-27,Bugs,negative
+6,4,Lopez Auto Repair,review,Spanish,2026-01-25,Other,positive
+7,4,Lopez Auto Repair,support,English,2025-09-20,Speed; Bugs,negative; negative
+8,5,Coral Auto Repair,support,English,2026-09-25,Bugs; Connections,negative; positive
+9,5,Coral Auto Repair,support,English,2026-07-30,Support,negative
+10,5,Coral Auto Repair,support,English,2026-04-25,Bugs; Setup,negative; negative
+11,5,Coral Auto Repair,survey,English,2026-11-24,Missing feature,negative
+12,6,Gulf Coast Salon,survey,English,2026-05-21,Missing feature; Hard to use,negative; negative
+13,6,Gulf Coast Salon,support,English,2026-11-24,Bugs,negative
+14,6,Gulf Coast Salon,support,English,2026-09-26,Bugs,negative
+15,6,Gulf Coast Salon,support,Spanish,2026-05-30,Price and billing,negative
+16,7,Ana's Cleaning,review,English,2026-02-06,Bugs,positive
+17,7,Ana's Cleaning,review,English,2026-12-03,Price and billing,negative
+18,7,Ana's Cleaning,support,mixed,2026-03-28,Speed,negative
+19,8,Martinez Bakery,support,English,2026-09-11,Speed,positive
+20,8,Martinez Bakery,support,English,2026-12-20,Bugs; Speed,neutral; neutral
+21,8,Martinez Bakery,support,English,2025-12-07,Bugs,negative
+22,9,Palm Auto Repair,support,English,2026-02-16,Other,negative
+23,10,Green Leaf Law Office,support,English,2026-09-15,Price and billing,negative
+24,10,Green Leaf Law Office,review,English,2026-12-20,Connections,negative
+25,11,Sunrise Dental,support,English,2026-11-29,Bugs,negative
+26,12,Martinez Landscaping,support,English,2026-07-20,Connections,negative
+27,12,Martinez Landscaping,review,English,2026-08-07,Speed; Setup,positive; negative
+28,12,Martinez Landscaping,support,English,2026-10-15,Bugs,negative
+29,13,Gulf Coast Cleaning,support,Spanish,2025-11-26,Support,negative
+30,13,Gulf Coast Cleaning,support,English,2026-10-07,Speed,negative
+31,13,Gulf Coast Cleaning,support,Spanish,2025-11-07,Setup,neutral
+32,14,Downtown Accounting,survey,English,2026-11-24,Bugs,negative
+33,15,Bayside Yoga,review,Spanish,2026-06-01,Missing feature,negative
+34,15,Bayside Yoga,support,Spanish,2026-03-11,Missing feature; Price and billing,negative; negative
+35,16,Bayside Law Office,support,English,2026-08-18,Missing feature; Bugs,negative; negative
+36,16,Bayside Law Office,review,English,2026-03-15,Support,neutral
+37,16,Bayside Law Office,support,Spanish,2026-07-21,Bugs,positive
+38,17,Casa Salon,support,English,2026-04-17,Price and billing,neutral
+39,18,Coral Yoga,support,English,2026-12-20,Bugs,neutral
+40,19,Downtown Law Office,support,English,2026-08-08,Support; Bugs,negative; negative
+41,19,Downtown Law Office,support,mixed,2026-04-21,Bugs,positive
+42,19,Downtown Law Office,review,Spanish,2025-08-13,Setup,negative
+43,20,Gulf Coast Pet Care,support,English,2026-11-29,Missing feature; Speed,negative; positive
+44,20,Gulf Coast Pet Care,review,Spanish,2026-08-24,Connections; Speed,neutral; negative
+45,21,Bayside Plumbing,survey,Spanish,2026-07-30,Other; Price and billing,positive; negative
+46,22,Ana's Accounting,support,Spanish,2026-06-07,Missing feature,negative
+47,22,Ana's Accounting,review,English,2026-04-22,Bugs; Setup,negative; negative
+48,23,Green Leaf Landscaping,support,English,2026-04-20,Speed; Support,negative; positive
+49,23,Green Leaf Landscaping,support,English,2026-09-17,Price and billing,positive
+50,23,Green Leaf Landscaping,survey,English,2026-03-10,Price and billing; Missing feature,negative; positive
+51,23,Green Leaf Landscaping,support,English,2026-01-11,Speed; Price and billing,negative; negative
+52,24,Green Leaf Yoga,survey,English,2026-04-08,Connections,negative
+53,24,Green Leaf Yoga,support,mixed,2026-09-14,Bugs,negative
+54,25,Gulf Coast Dental,review,Spanish,2026-10-30,Bugs,negative
+55,26,Casa Accounting,support,Spanish,2026-07-16,Speed,negative
+56,26,Casa Accounting,support,Spanish,2026-09-11,Bugs,negative
+57,27,Casa Law Office,support,English,2026-08-04,Support,negative
+58,27,Casa Law Office,review,Spanish,2026-11-19,Hard to use,negative
+59,28,Miller Yoga,support,Spanish,2026-11-24,Price and billing,neutral
+60,29,Riverside Landscaping,support,English,2026-08-03,Connections,neutral
+61,29,Riverside Landscaping,survey,English,2026-02-28,Bugs; Setup,negative; negative
+62,30,Bayside Plumbing,review,English,2026-04-05,Setup,negative
+63,31,Ana's Salon,support,Spanish,2026-07-27,Bugs; Price and billing,negative; positive
+64,31,Ana's Salon,support,English,2026-06-15,Speed; Support,negative; negative
+65,32,Casa Salon,support,English,2026-10-26,Speed; Bugs,negative; negative
+66,32,Casa Salon,support,English,2026-12-03,Bugs,neutral
+67,33,Miller Yoga,support,Spanish,2026-05-29,Speed,neutral
+68,33,Miller Yoga,support,English,2026-05-11,Speed,neutral
+69,35,Miller Auto Repair,survey,Spanish,2026-06-16,Bugs,positive
+70,35,Miller Auto Repair,support,Spanish,2026-04-13,Bugs,negative
+71,35,Miller Auto Repair,survey,Spanish,2026-01-04,Support; Setup,positive; negative
+72,36,Casa Auto Repair,support,Spanish,2026-09-01,Bugs,negative
+73,37,Lopez Salon,review,English,2026-09-06,Missing feature,neutral
+74,37,Lopez Salon,support,English,2026-06-20,Bugs,negative
+75,38,Sunrise Salon,survey,English,2025-10-26,Support,positive
+76,38,Sunrise Salon,support,English,2026-07-27,Bugs,negative
+77,38,Sunrise Salon,support,English,2026-09-06,Bugs,negative
+78,38,Sunrise Salon,support,English,2025-08-23,Price and billing; Other,neutral; positive
+79,39,Downtown Cleaning,support,English,2026-08-03,Missing feature; Other,positive; negative
+80,40,Ana's Plumbing,support,English,2026-10-21,Price and billing,negative
+81,40,Ana's Plumbing,review,English,2026-07-25,Support; Bugs,positive; negative
+82,42,Casa Pet Care,support,Spanish,2026-07-29,Price and billing,neutral
+83,43,Riverside Photography,support,mixed,2026-12-03,Other,negative
+84,43,Riverside Photography,review,English,2026-11-27,Connections,negative
+85,44,Miller Accounting,support,English,2026-08-19,Bugs,negative
+86,44,Miller Accounting,support,Spanish,2026-10-16,Missing feature,negative
+87,45,Lopez Auto Repair,support,English,2026-08-10,Missing feature,negative
+88,45,Lopez Auto Repair,support,English,2026-07-25,Price and billing; Missing feature,negative; neutral
+89,45,Lopez Auto Repair,support,English,2026-07-21,Bugs; Other,positive; positive
+90,46,Riverside Auto Repair,support,Spanish,2026-11-15,Bugs,negative
+91,47,Martinez Yoga,support,English,2026-06-16,Price and billing,negative
+92,47,Martinez Yoga,review,English,2026-11-07,Bugs,positive
+93,48,Green Leaf Bakery,support,Spanish,2026-09-17,Speed; Support,negative; negative
+94,48,Green Leaf Bakery,survey,English,2026-07-21,Price and billing,neutral
+95,48,Green Leaf Bakery,support,English,2026-09-10,Speed,negative
+96,49,Sunrise Pet Care,support,English,2026-12-08,Missing feature,positive
+97,49,Sunrise Pet Care,review,English,2026-03-18,Support,negative
+98,50,Green Leaf Bakery,support,English,2026-08-16,Missing feature,positive
+99,51,Green Leaf Auto Repair,support,English,2026-11-16,Connections; Speed,positive; negative
+100,51,Green Leaf Auto Repair,support,English,2026-02-15,Bugs; Missing feature,negative; negative
+101,51,Green Leaf Auto Repair,support,English,2026-02-06,Missing feature,negative
+102,51,Green Leaf Auto Repair,support,English,2025-12-11,Setup,positive
+103,53,Gulf Coast Yoga,support,English,2026-07-31,Bugs,positive
+104,54,Downtown Yoga,survey,English,2026-08-03,Bugs,neutral
+105,54,Downtown Yoga,support,Spanish,2026-05-21,Bugs,positive
+106,54,Downtown Yoga,survey,English,2025-10-14,Speed; Setup,negative; negative
+107,55,Gulf Coast Photography,survey,English,2025-11-15,Bugs; Price and billing,negative; positive
+108,55,Gulf Coast Photography,support,Spanish,2025-11-21,Setup; Hard to use,positive; neutral
+109,56,Downtown Photography,survey,English,2025-12-31,Bugs,neutral
+110,56,Downtown Photography,support,Spanish,2026-11-07,Missing feature,negative
+111,57,Martinez Pet Care,support,English,2026-10-15,Price and billing,positive
+112,59,Riverside Dental,review,English,2026-07-30,Missing feature; Bugs,negative; negative
+113,59,Riverside Dental,support,Spanish,2026-04-20,Bugs,negative
+114,60,Coral Landscaping,survey,English,2026-02-16,Price and billing; Hard to use,negative; negative
+115,60,Coral Landscaping,survey,Spanish,2026-07-16,Bugs,negative
+116,61,Blue Door Salon,survey,Spanish,2026-09-01,Setup; Bugs,positive; positive
+117,61,Blue Door Salon,support,English,2026-12-14,Support; Price and billing,negative; negative
+118,61,Blue Door Salon,support,English,2026-09-18,Support,neutral
+119,61,Blue Door Salon,review,English,2026-08-21,Setup,positive
+120,62,Coral Landscaping,support,Spanish,2026-09-27,Hard to use,neutral
+121,62,Coral Landscaping,support,Spanish,2026-05-24,Missing feature; Setup,negative; positive
+122,64,Lopez Photography,support,English,2026-07-23,Connections,positive
+123,64,Lopez Photography,support,English,2025-12-05,Speed,neutral
+124,65,Coral Yoga,support,English,2026-08-06,Support,positive
+125,65,Coral Yoga,support,Spanish,2026-02-12,Speed,negative
+126,66,Ana's Law Office,review,mixed,2026-10-30,Price and billing,positive
+127,66,Ana's Law Office,support,Spanish,2026-03-26,Support,negative
+128,66,Ana's Law Office,review,English,2026-04-22,Missing feature,negative
+129,66,Ana's Law Office,review,Spanish,2026-01-09,Bugs,negative
+130,67,Casa Cleaning,support,English,2026-04-19,Speed,neutral
+131,68,Blue Door Photography,support,English,2026-12-16,Missing feature; Setup,positive; negative
+132,68,Blue Door Photography,support,English,2026-12-16,Missing feature,negative
+133,69,Bayside Dental,support,English,2026-06-08,Bugs; Other,negative; negative
+134,71,Green Leaf Cleaning,review,English,2026-04-07,Setup,positive
+135,72,Riverside Landscaping,support,Spanish,2026-12-04,Missing feature,negative
+136,72,Riverside Landscaping,support,mixed,2026-07-01,Support,positive
+137,72,Riverside Landscaping,support,English,2025-09-04,Setup,negative
+138,72,Riverside Landscaping,support,English,2026-08-22,Connections,negative
+139,74,Blue Door Photography,support,Spanish,2026-08-21,Price and billing,negative
+140,74,Blue Door Photography,support,Spanish,2026-07-04,Bugs,positive
+141,74,Blue Door Photography,support,English,2026-05-12,Missing feature; Bugs,negative; positive
+142,74,Blue Door Photography,support,English,2026-03-11,Support,neutral
+143,75,Sunrise Auto Repair,support,English,2026-06-09,Bugs,negative
+144,76,Gulf Coast Photography,review,English,2026-04-07,Price and billing,negative
+145,76,Gulf Coast Photography,support,Spanish,2026-11-08,Speed,negative
+146,77,Casa Dental,support,English,2026-07-13,Speed; Other,positive; positive
+147,77,Casa Dental,support,English,2025-10-09,Connections,negative
+148,77,Casa Dental,survey,Spanish,2026-07-29,Bugs,neutral
+149,78,Sunrise Bakery,survey,mixed,2026-12-07,Hard to use; Bugs,positive; negative
+150,79,Downtown Accounting,support,English,2026-09-06,Bugs,negative
+151,79,Downtown Accounting,support,English,2026-11-20,Support; Hard to use,negative; negative
+152,80,Green Leaf Yoga,review,English,2026-09-29,Hard to use,negative
+153,80,Green Leaf Yoga,review,English,2026-03-26,Speed,negative
+154,80,Green Leaf Yoga,support,English,2026-10-23,Hard to use,positive
+155,81,Sunrise Pet Care,support,English,2026-11-07,Speed,negative
+156,82,Ana's Photography,support,English,2026-09-25,Hard to use,neutral
+157,82,Ana's Photography,support,English,2026-04-22,Bugs; Price and billing,neutral; negative
+158,82,Ana's Photography,survey,English,2026-10-29,Missing feature,positive
+159,83,Casa Plumbing,support,English,2026-10-19,Support,positive
+160,83,Casa Plumbing,support,English,2026-10-25,Bugs; Support,negative; neutral
+161,83,Casa Plumbing,support,English,2026-10-29,Support,positive
+162,84,Martinez Salon,review,English,2025-11-26,Bugs,negative
+163,84,Martinez Salon,support,English,2026-03-12,Speed,negative
+164,84,Martinez Salon,support,mixed,2026-01-23,Speed,negative
+165,85,Palm Pet Care,survey,mixed,2026-05-06,Price and billing,negative
+166,86,Bayside Law Office,support,Spanish,2026-10-18,Price and billing; Bugs,positive; negative
+167,86,Bayside Law Office,support,Spanish,2026-11-22,Speed,negative
+168,87,Sunrise Bakery,review,English,2026-11-06,Connections,negative
+169,87,Sunrise Bakery,support,Spanish,2026-04-29,Support,negative
+170,88,Downtown Accounting,support,English,2026-10-13,Hard to use,neutral
+171,89,Coral Auto Repair,support,Spanish,2026-10-03,Bugs; Speed,negative; negative
+172,89,Coral Auto Repair,support,Spanish,2026-12-12,Bugs,neutral
+173,91,Coral Bakery,support,English,2026-12-08,Missing feature,neutral
+174,93,Sunrise Plumbing,review,Spanish,2026-12-01,Bugs,negative
+175,93,Sunrise Plumbing,review,Spanish,2026-05-24,Missing feature,negative
+176,93,Sunrise Plumbing,support,Spanish,2026-06-16,Setup,neutral
+177,94,Casa Dental,support,English,2026-05-16,Bugs,positive
+178,94,Casa Dental,review,Spanish,2026-10-24,Connections,positive
+179,94,Casa Dental,support,English,2026-04-10,Bugs,negative
+180,95,Riverside Pet Care,support,English,2026-04-04,Other,neutral
+181,96,Blue Door Dental,survey,English,2026-10-14,Connections,positive
+182,96,Blue Door Dental,review,English,2026-01-24,Hard to use,negative
+183,96,Blue Door Dental,support,English,2025-09-07,Setup,positive
+184,97,Martinez Salon,review,Spanish,2026-09-22,Speed,positive
+185,97,Martinez Salon,support,mixed,2026-08-05,Speed,negative
+186,98,Gulf Coast Pet Care,review,English,2025-10-29,Speed,negative
+187,98,Gulf Coast Pet Care,support,Spanish,2025-11-15,Bugs,positive
+188,100,Coral Cleaning,support,Spanish,2026-10-31,Bugs,positive
+189,101,Palm Yoga,support,English,2026-09-04,Price and billing,negative
+190,101,Palm Yoga,support,English,2026-11-17,Missing feature,negative
+191,102,Downtown Pet Care,survey,Spanish,2026-11-07,Speed,negative
+192,102,Downtown Pet Care,survey,English,2026-09-06,Missing feature,negative
+193,103,Coral Law Office,review,English,2026-10-03,Bugs,positive
+194,104,Martinez Yoga,review,English,2026-10-03,Missing feature; Support,positive; negative
+195,104,Martinez Yoga,support,English,2026-03-17,Bugs; Price and billing,negative; negative
+196,104,Martinez Yoga,support,Spanish,2026-02-28,Missing feature; Support,negative; positive
+197,105,Lopez Yoga,support,English,2026-11-06,Bugs,negative
+198,105,Lopez Yoga,survey,Spanish,2026-07-10,Hard to use,negative
+199,106,Martinez Auto Repair,support,English,2026-10-07,Missing feature,negative
+200,107,Palm Dental,review,Spanish,2026-08-13,Bugs; Missing feature,negative; negative
+201,107,Palm Dental,support,English,2026-01-07,Price and billing,positive
+202,107,Palm Dental,review,Spanish,2026-04-02,Price and billing; Speed,negative; negative
+203,108,Casa Accounting,support,English,2025-10-13,Setup,neutral
+204,108,Casa Accounting,support,English,2026-01-13,Bugs; Support,negative; negative
+205,108,Casa Accounting,support,Spanish,2026-12-09,Hard to use,positive
+206,108,Casa Accounting,support,Spanish,2026-09-04,Connections; Missing feature,negative; positive
+207,109,Palm Plumbing,support,English,2026-12-08,Bugs,negative
+208,110,Casa Dental,support,English,2026-07-13,Missing feature,neutral
+209,110,Casa Dental,review,Spanish,2026-04-12,Support,positive
+210,111,Sunrise Accounting,support,English,2026-04-21,Missing feature; Hard to use,negative; neutral
+211,111,Sunrise Accounting,review,English,2026-09-23,Bugs; Speed,positive; negative
+212,111,Sunrise Accounting,support,English,2025-11-27,Bugs,positive
+213,112,Casa Auto Repair,review,Spanish,2026-03-29,Support,neutral
+214,112,Casa Auto Repair,review,mixed,2026-09-22,Price and billing,negative
+215,113,Bayside Auto Repair,review,English,2026-11-24,Other; Bugs,neutral; negative
+216,113,Bayside Auto Repair,support,Spanish,2026-02-11,Bugs; Support,negative; negative
+217,114,Gulf Coast Photography,support,Spanish,2026-02-01,Setup; Hard to use,negative; negative
+218,114,Gulf Coast Photography,review,mixed,2026-07-09,Missing feature,neutral
+219,115,Coral Yoga,support,Spanish,2026-03-25,Missing feature,positive
+220,115,Coral Yoga,support,English,2026-08-24,Speed; Bugs,positive; negative
+221,116,Lopez Landscaping,support,English,2026-01-01,Speed,negative
+222,118,Blue Door Salon,support,Spanish,2026-11-11,Bugs,negative
+223,118,Blue Door Salon,support,English,2025-12-12,Bugs,negative
+224,118,Blue Door Salon,support,mixed,2026-11-09,Support,neutral
+225,119,Gulf Coast Law Office,survey,English,2026-10-17,Price and billing; Connections,negative; positive
+226,120,Blue Door Plumbing,support,Spanish,2025-10-08,Price and billing,negative
+227,121,Miller Auto Repair,review,Spanish,2026-09-23,Speed,positive
+228,121,Miller Auto Repair,review,Spanish,2026-10-14,Price and billing,neutral
+229,121,Miller Auto Repair,survey,English,2026-11-07,Support,negative
+230,121,Miller Auto Repair,support,English,2026-09-14,Missing feature,neutral
+231,122,Miller Law Office,review,English,2026-08-15,Missing feature,negative
+232,122,Miller Law Office,review,English,2026-07-16,Support,negative
+233,123,Coral Cleaning,support,English,2026-08-30,Bugs,negative
+234,126,Ana's Accounting,support,English,2025-12-02,Setup; Bugs,negative; negative
+235,126,Ana's Accounting,support,Spanish,2026-02-11,Connections,negative
+236,126,Ana's Accounting,review,English,2025-11-17,Bugs; Missing feature,positive; positive
+237,126,Ana's Accounting,review,English,2026-09-23,Price and billing,negative
+238,127,Gulf Coast Cleaning,survey,mixed,2025-10-06,Support,negative
+239,128,Palm Dental,support,English,2026-04-18,Speed,neutral
+240,128,Palm Dental,survey,English,2026-08-10,Price and billing,negative
+241,128,Palm Dental,survey,English,2026-08-18,Price and billing,negative
+242,129,Coral Auto Repair,support,English,2025-12-12,Price and billing,negative
+243,130,Green Leaf Plumbing,support,Spanish,2026-12-13,Other,negative
+244,130,Green Leaf Plumbing,support,English,2026-09-27,Bugs; Missing feature,negative; negative
+245,130,Green Leaf Plumbing,support,English,2026-12-11,Price and billing,positive
+246,131,Martinez Dental,survey,English,2026-07-25,Speed,positive
+247,132,Ana's Plumbing,support,English,2025-12-26,Price and billing; Hard to use,positive; negative
+248,132,Ana's Plumbing,review,English,2026-11-22,Connections; Bugs,negative; negative
+249,132,Ana's Plumbing,survey,English,2026-10-26,Hard to use,negative
+250,133,Riverside Law Office,review,English,2026-09-02,Other; Price and billing,positive; negative
+251,134,Palm Yoga,review,English,2026-07-25,Bugs,negative
+252,134,Palm Yoga,survey,English,2026-04-02,Bugs,negative
+253,134,Palm Yoga,support,Spanish,2026-12-20,Bugs,negative
+254,134,Palm Yoga,review,English,2026-11-24,Missing feature,negative
+255,135,Palm Landscaping,support,English,2026-06-08,Bugs,negative
+256,135,Palm Landscaping,survey,English,2025-12-17,Price and billing,negative
+257,136,Ana's Bakery,review,English,2026-11-01,Connections,negative
+258,136,Ana's Bakery,support,English,2026-08-01,Missing feature,negative
+259,137,Coral Salon,support,English,2026-03-12,Support,negative
+260,138,Downtown Dental,review,English,2026-11-14,Bugs,positive
+261,140,Lopez Pet Care,review,English,2026-04-14,Missing feature,negative
+262,140,Lopez Pet Care,support,English,2025-11-21,Setup; Hard to use,neutral; negative
+263,140,Lopez Pet Care,survey,mixed,2026-11-28,Support,neutral
+264,141,Martinez Landscaping,support,English,2026-12-18,Price and billing; Support,positive; negative
+265,142,Casa Photography,review,English,2026-03-15,Price and billing,negative
+266,142,Casa Photography,review,English,2026-06-03,Bugs,negative
+267,142,Casa Photography,survey,English,2026-04-14,Connections,negative
+268,142,Casa Photography,survey,English,2026-07-23,Hard to use,positive
+269,143,Bayside Bakery,support,mixed,2025-11-13,Other,positive
+270,143,Bayside Bakery,support,English,2026-07-05,Bugs,neutral
+271,144,Gulf Coast Accounting,support,English,2026-08-21,Speed,negative
+272,144,Gulf Coast Accounting,review,English,2026-01-21,Bugs,positive
+273,144,Gulf Coast Accounting,survey,English,2025-11-14,Speed; Missing feature,neutral; positive
+274,145,Lopez Plumbing,review,English,2026-10-11,Bugs; Support,negative; negative
+275,146,Miller Auto Repair,support,English,2026-07-08,Price and billing; Hard to use,negative; negative
+276,147,Palm Cleaning,survey,English,2026-02-07,Hard to use,negative
+277,147,Palm Cleaning,support,English,2026-12-12,Speed,positive
+278,148,Ana's Yoga,support,English,2026-05-05,Bugs,positive
+279,148,Ana's Yoga,support,English,2026-08-23,Bugs,positive
+280,149,Downtown Bakery,support,English,2026-11-06,Support; Bugs,negative; positive
+281,150,Bayside Pet Care,support,English,2026-07-31,Bugs,neutral
+282,151,Palm Salon,support,English,2025-07-24,Setup,negative
+283,151,Palm Salon,support,Spanish,2026-09-10,Bugs,negative
+284,151,Palm Salon,support,English,2026-08-12,Missing feature,negative
+285,152,Bayside Auto Repair,support,Spanish,2025-11-24,Missing feature; Setup,positive; neutral
+286,152,Bayside Auto Repair,support,Spanish,2026-10-02,Bugs,negative
+287,152,Bayside Auto Repair,support,English,2025-11-25,Setup; Price and billing,negative; neutral
+288,152,Bayside Auto Repair,support,Spanish,2026-11-02,Bugs,neutral
+289,153,Coral Accounting,support,English,2026-09-15,Missing feature,neutral
+290,153,Coral Accounting,support,English,2026-05-14,Price and billing,negative
+291,154,Blue Door Bakery,review,English,2026-12-13,Speed,negative
+292,154,Blue Door Bakery,survey,English,2026-11-21,Missing feature,positive
+293,154,Blue Door Bakery,support,Spanish,2026-09-14,Speed; Support,negative; positive
+294,154,Blue Door Bakery,support,Spanish,2026-11-19,Missing feature; Bugs,positive; neutral
+295,155,Gulf Coast Plumbing,support,English,2026-09-01,Hard to use,negative
+296,156,Lopez Bakery,review,English,2026-07-24,Bugs,negative
+297,157,Martinez Dental,support,English,2026-10-13,Bugs; Hard to use,negative; negative
+298,157,Martinez Dental,support,English,2026-06-13,Bugs,positive
+299,157,Martinez Dental,support,English,2026-06-14,Support,negative
+300,157,Martinez Dental,support,English,2026-06-16,Other,negative
+301,158,Miller Plumbing,support,Spanish,2026-11-29,Price and billing,neutral
+302,159,Blue Door Cleaning,review,Spanish,2026-04-29,Missing feature; Bugs,positive; positive
+303,161,Green Leaf Accounting,support,English,2026-09-30,Hard to use,neutral
+304,162,Miller Photography,support,Spanish,2026-06-28,Missing feature,negative
+305,162,Miller Photography,support,Spanish,2026-11-14,Price and billing; Bugs,negative; positive
+306,163,Lopez Photography,support,English,2026-09-22,Bugs; Connections,negative; positive
+307,163,Lopez Photography,support,Spanish,2026-07-13,Bugs,neutral
+308,163,Lopez Photography,survey,Spanish,2026-08-18,Price and billing,negative
+309,163,Lopez Photography,support,Spanish,2026-04-17,Bugs; Price and billing,negative; positive
+310,164,Sunrise Pet Care,support,Spanish,2026-11-23,Bugs,negative
+311,164,Sunrise Pet Care,support,English,2026-09-22,Connections; Price and billing,negative; neutral
+312,164,Sunrise Pet Care,support,English,2026-05-09,Bugs,neutral
+313,164,Sunrise Pet Care,survey,English,2026-12-05,Bugs,positive
+314,165,Miller Bakery,survey,mixed,2026-12-19,Support,positive
+315,166,Blue Door Photography,review,mixed,2026-07-27,Setup,neutral
+316,167,Riverside Salon,support,mixed,2025-08-24,Connections,negative
+317,167,Riverside Salon,survey,English,2025-12-22,Missing feature,negative
+318,168,Sunrise Accounting,review,Spanish,2025-08-24,Speed,negative
+319,168,Sunrise Accounting,support,English,2026-02-19,Connections,negative
+320,168,Sunrise Accounting,review,English,2026-06-19,Missing feature,negative
+321,169,Lopez Yoga,review,mixed,2026-09-02,Speed,negative
+322,170,Ana's Accounting,review,English,2026-03-05,Bugs,negative
+323,171,Downtown Law Office,support,English,2026-11-01,Price and billing,negative
+324,171,Downtown Law Office,review,English,2026-10-16,Missing feature,negative
+325,172,Gulf Coast Photography,support,English,2026-10-12,Setup,negative
+326,172,Gulf Coast Photography,survey,English,2026-10-21,Missing feature,positive
+327,173,Coral Dental,support,Spanish,2026-05-18,Bugs,positive
+328,173,Coral Dental,review,English,2026-04-16,Support,negative
+329,175,Gulf Coast Law Office,support,English,2026-09-19,Bugs,negative
+330,175,Gulf Coast Law Office,survey,English,2026-08-27,Missing feature; Connections,negative; neutral
+331,175,Gulf Coast Law Office,survey,English,2026-10-26,Bugs,positive
+332,175,Gulf Coast Law Office,survey,English,2026-09-09,Bugs,negative
+333,176,Martinez Salon,support,English,2026-12-16,Bugs,negative
+334,176,Martinez Salon,support,mixed,2026-11-18,Price and billing,positive
+335,176,Martinez Salon,survey,mixed,2026-12-15,Bugs,positive
+336,177,Downtown Yoga,support,English,2026-10-17,Price and billing; Bugs,negative; positive
+337,178,Downtown Accounting,review,English,2026-09-08,Bugs,negative
+338,178,Downtown Accounting,support,Spanish,2025-08-14,Missing feature,negative
+339,180,Green Leaf Plumbing,support,mixed,2026-08-25,Price and billing; Bugs,negative; negative
+340,180,Green Leaf Plumbing,support,English,2026-08-20,Price and billing,negative
+341,181,Casa Photography,support,English,2026-06-22,Price and billing,neutral
+342,182,Sunrise Bakery,support,English,2026-08-01,Bugs; Connections,positive; positive
+343,183,Palm Accounting,support,English,2026-09-10,Missing feature; Price and billing,negative; neutral
+344,183,Palm Accounting,support,mixed,2026-07-11,Missing feature,negative
+345,183,Palm Accounting,support,English,2026-09-09,Support,neutral
+346,184,Riverside Yoga,support,English,2026-04-05,Missing feature,neutral
+347,184,Riverside Yoga,review,English,2026-10-13,Speed,negative
+348,185,Palm Yoga,support,English,2026-08-16,Hard to use,negative
+349,185,Palm Yoga,review,English,2026-10-24,Speed,negative
+350,185,Palm Yoga,review,English,2026-09-30,Price and billing; Support,negative; negative
+351,186,Gulf Coast Pet Care,support,Spanish,2026-12-03,Setup,positive
+352,186,Gulf Coast Pet Care,survey,English,2026-12-14,Bugs,positive
+353,186,Gulf Coast Pet Care,support,English,2026-11-21,Price and billing; Connections,positive; neutral
+354,187,Gulf Coast Yoga,review,Spanish,2026-07-04,Missing feature,negative
+355,188,Gulf Coast Pet Care,support,Spanish,2026-09-06,Bugs,neutral
+356,188,Gulf Coast Pet Care,support,English,2026-08-16,Hard to use; Price and billing,positive; neutral
+357,188,Gulf Coast Pet Care,survey,English,2026-04-18,Hard to use,negative
+358,188,Gulf Coast Pet Care,support,English,2026-07-03,Speed,negative
+359,189,Palm Auto Repair,survey,English,2026-11-27,Missing feature; Connections,positive; negative
+360,189,Palm Auto Repair,survey,English,2026-11-28,Missing feature; Speed,negative; negative
+361,190,Martinez Dental,support,English,2026-04-03,Missing feature,positive
+362,190,Martinez Dental,support,mixed,2026-08-05,Bugs,negative
+363,190,Martinez Dental,review,Spanish,2025-10-22,Bugs,positive
+364,192,Sunrise Cleaning,review,mixed,2026-04-04,Setup,negative
+365,192,Sunrise Cleaning,support,English,2026-04-17,Speed,negative
+366,193,Palm Dental,support,mixed,2026-03-14,Connections,positive
+367,193,Palm Dental,support,English,2026-03-06,Price and billing; Support,negative; negative
+368,194,Downtown Yoga,review,English,2025-11-25,Bugs,negative
+369,194,Downtown Yoga,support,Spanish,2025-10-17,Speed; Setup,negative; positive
+370,194,Downtown Yoga,support,English,2025-09-29,Support,negative
+371,195,Ana's Yoga,support,English,2026-10-01,Support,neutral
+372,196,Palm Photography,review,Spanish,2026-10-16,Connections; Price and billing,negative; negative
+373,196,Palm Photography,support,Spanish,2026-05-11,Missing feature,positive
+374,196,Palm Photography,support,English,2026-11-09,Missing feature,negative
+375,196,Palm Photography,support,Spanish,2026-11-10,Hard to use,neutral
+376,197,Lopez Landscaping,survey,Spanish,2026-07-11,Missing feature,positive
+377,197,Lopez Landscaping,support,English,2026-05-19,Bugs; Price and billing,negative; positive
+378,197,Lopez Landscaping,survey,English,2026-01-12,Setup,negative
+379,199,Lopez Dental,survey,English,2026-05-20,Bugs; Price and billing,negative; negative
+380,199,Lopez Dental,review,English,2026-08-08,Price and billing,positive
+381,200,Casa Bakery,support,English,2026-11-10,Missing feature,negative
+382,200,Casa Bakery,support,Spanish,2026-05-12,Price and billing,positive
+383,200,Casa Bakery,survey,English,2026-10-13,Speed; Bugs,positive; negative
+384,200,Casa Bakery,support,English,2026-07-21,Speed; Hard to use,positive; neutral
+385,201,Palm Landscaping,support,English,2026-04-13,Price and billing; Connections,negative; positive
+386,201,Palm Landscaping,support,English,2026-02-20,Setup,negative
+387,202,Miller Cleaning,review,English,2026-11-18,Missing feature,negative
+388,202,Miller Cleaning,review,English,2026-11-11,Bugs,positive
+389,203,Lopez Law Office,review,Spanish,2026-03-10,Support,negative
+390,204,Gulf Coast Bakery,survey,Spanish,2026-11-19,Missing feature,positive
+391,204,Gulf Coast Bakery,support,English,2026-05-27,Speed,positive
+392,205,Riverside Plumbing,survey,English,2026-06-28,Price and billing,negative
+393,206,Lopez Pet Care,review,English,2026-10-29,Bugs,negative
+394,206,Lopez Pet Care,support,English,2026-09-28,Hard to use,positive
+395,206,Lopez Pet Care,review,Spanish,2026-12-18,Support,positive
+396,207,Bayside Auto Repair,review,English,2026-10-28,Missing feature,negative
+397,207,Bayside Auto Repair,review,English,2026-10-01,Bugs; Support,negative; negative
+398,207,Bayside Auto Repair,support,English,2026-08-21,Setup,negative
+399,207,Bayside Auto Repair,support,English,2026-11-04,Missing feature,negative
+400,208,Blue Door Accounting,review,English,2026-12-01,Bugs,negative
+401,209,Coral Pet Care,support,English,2026-04-27,Price and billing; Support,neutral; negative
+402,209,Coral Pet Care,survey,Spanish,2026-10-18,Speed,negative
+403,209,Coral Pet Care,support,Spanish,2026-06-25,Bugs,negative
+404,210,Ana's Photography,support,English,2026-08-15,Missing feature,positive
+405,210,Ana's Photography,support,Spanish,2026-10-26,Speed,negative
+406,211,Blue Door Plumbing,support,Spanish,2026-08-16,Bugs; Other,negative; negative
+407,211,Blue Door Plumbing,support,Spanish,2026-06-12,Connections,negative
+408,211,Blue Door Plumbing,survey,Spanish,2026-01-01,Setup,negative
+409,211,Blue Door Plumbing,review,English,2026-07-11,Price and billing; Bugs,negative; positive
+410,212,Downtown Bakery,review,mixed,2026-05-16,Other; Connections,neutral; negative
+411,212,Downtown Bakery,survey,English,2026-07-12,Missing feature,negative
+412,213,Sunrise Plumbing,review,English,2026-01-05,Support; Setup,negative; negative
+413,214,Palm Law Office,survey,Spanish,2026-08-31,Hard to use,neutral
+414,214,Palm Law Office,review,Spanish,2026-09-30,Bugs,negative
+415,215,Riverside Law Office,survey,English,2026-03-23,Bugs; Support,negative; negative
+416,216,Palm Yoga,review,English,2026-03-21,Bugs,negative
+417,217,Gulf Coast Plumbing,review,English,2025-09-08,Price and billing,negative
+418,217,Gulf Coast Plumbing,support,English,2026-02-09,Price and billing,negative
+419,217,Gulf Coast Plumbing,support,English,2026-04-21,Missing feature; Bugs,negative; positive
+420,217,Gulf Coast Plumbing,support,English,2025-08-30,Price and billing,neutral
+421,219,Coral Salon,review,English,2026-03-12,Bugs,negative
+422,219,Coral Salon,support,English,2026-01-02,Support; Bugs,positive; negative
+423,219,Coral Salon,review,English,2026-06-12,Price and billing,negative
+424,220,Blue Door Yoga,support,English,2026-07-03,Bugs; Missing feature,negative; negative
+425,220,Blue Door Yoga,support,English,2026-05-10,Setup,positive
+426,223,Palm Cleaning,review,Spanish,2025-07-30,Bugs; Setup,positive; negative
+427,224,Casa Auto Repair,review,Spanish,2026-07-28,Bugs; Missing feature,neutral; negative
+428,224,Casa Auto Repair,survey,English,2026-09-03,Missing feature,negative
+429,225,Coral Salon,support,English,2026-10-20,Missing feature; Bugs,negative; negative
+430,225,Coral Salon,support,Spanish,2026-04-20,Connections,positive
+431,226,Blue Door Bakery,support,English,2026-05-25,Connections,negative
+432,226,Blue Door Bakery,survey,English,2026-06-29,Support; Speed,negative; negative
+433,226,Blue Door Bakery,support,English,2026-10-16,Hard to use,positive
+434,227,Bayside Plumbing,review,Spanish,2026-05-26,Missing feature,negative
+435,227,Bayside Plumbing,support,mixed,2026-04-11,Bugs,negative
+436,229,Martinez Auto Repair,survey,mixed,2026-09-18,Speed,neutral
+437,229,Martinez Auto Repair,review,Spanish,2026-11-17,Price and billing,negative
+438,229,Martinez Auto Repair,survey,English,2026-12-18,Bugs,positive
+439,230,Lopez Law Office,review,English,2026-12-16,Speed,negative
+440,231,Ana's Plumbing,support,English,2026-09-03,Missing feature,positive
+441,232,Blue Door Yoga,support,English,2026-03-22,Hard to use,negative
+442,232,Blue Door Yoga,survey,English,2026-09-03,Bugs,negative
+443,234,Miller Pet Care,survey,English,2026-12-18,Missing feature; Bugs,neutral; neutral
+444,234,Miller Pet Care,support,English,2026-11-29,Bugs,negative
+445,235,Downtown Salon,support,English,2026-07-11,Bugs,negative
+446,235,Downtown Salon,support,English,2025-12-12,Missing feature,negative
+447,236,Sunrise Plumbing,support,mixed,2026-10-17,Missing feature; Speed,negative; positive
+448,236,Sunrise Plumbing,review,English,2026-12-06,Support; Hard to use,negative; negative
+449,236,Sunrise Plumbing,support,English,2026-09-03,Speed; Price and billing,negative; negative
+450,236,Sunrise Plumbing,support,Spanish,2026-10-17,Hard to use,negative
+451,238,Blue Door Yoga,support,English,2026-10-27,Hard to use,neutral
+452,239,Ana's Bakery,support,English,2026-12-02,Bugs,positive
+453,239,Ana's Bakery,support,English,2026-12-07,Price and billing,positive
+454,240,Green Leaf Bakery,support,Spanish,2026-01-10,Connections; Bugs,negative; negative
+455,240,Green Leaf Bakery,support,English,2026-07-05,Bugs,negative
+456,240,Green Leaf Bakery,support,mixed,2025-12-22,Setup; Bugs,negative; negative
+457,241,Sunrise Accounting,review,Spanish,2026-08-17,Missing feature,negative
+458,242,Lopez Photography,support,English,2026-03-24,Connections; Bugs,negative; negative
+459,242,Lopez Photography,support,English,2026-06-27,Price and billing,negative
+460,243,Gulf Coast Law Office,review,Spanish,2026-09-28,Support,negative
+461,243,Gulf Coast Law Office,survey,Spanish,2026-05-03,Setup; Speed,negative; positive
+462,244,Martinez Auto Repair,review,English,2026-10-22,Missing feature,positive
+463,244,Martinez Auto Repair,support,English,2026-09-23,Price and billing,negative
+464,245,Green Leaf Bakery,support,English,2026-10-21,Missing feature,negative
+465,245,Green Leaf Bakery,support,Spanish,2026-06-01,Bugs,positive
+466,245,Green Leaf Bakery,survey,Spanish,2026-05-08,Connections,positive
+467,245,Green Leaf Bakery,review,English,2026-03-11,Bugs,neutral
+468,247,Miller Salon,support,English,2026-07-06,Support,negative
+469,247,Miller Salon,support,mixed,2026-05-02,Bugs,negative
+470,248,Coral Salon,support,English,2026-10-12,Support; Bugs,negative; neutral
+471,248,Coral Salon,survey,English,2026-06-27,Speed,negative
+472,249,Casa Accounting,support,English,2026-09-09,Price and billing; Speed,positive; neutral
+473,249,Casa Accounting,review,English,2025-12-08,Support; Hard to use,neutral; positive
+474,249,Casa Accounting,review,English,2025-12-03,Hard to use,positive
+475,249,Casa Accounting,review,English,2026-06-20,Price and billing,negative
+476,250,Martinez Yoga,survey,English,2026-08-05,Price and billing,negative
+477,250,Martinez Yoga,support,English,2026-11-12,Support,positive
+478,250,Martinez Yoga,review,English,2026-07-03,Speed,negative
+479,251,Lopez Dental,survey,English,2026-11-21,Price and billing,negative
+480,251,Lopez Dental,survey,English,2026-12-18,Bugs,positive
+481,252,Lopez Landscaping,support,English,2025-10-20,Price and billing,neutral
+482,252,Lopez Landscaping,review,Spanish,2026-07-10,Speed; Bugs,negative; negative
+483,252,Lopez Landscaping,support,English,2026-06-18,Speed,negative
+484,253,Casa Landscaping,support,mixed,2026-10-11,Bugs,negative
+485,253,Casa Landscaping,review,English,2026-06-14,Speed,positive
+486,253,Casa Landscaping,support,English,2026-11-15,Bugs,positive
+487,253,Casa Landscaping,support,Spanish,2026-05-01,Bugs,negative
+488,254,Riverside Auto Repair,support,Spanish,2026-08-25,Connections; Bugs,negative; negative
+489,255,Palm Photography,support,Spanish,2026-11-19,Speed,positive
+490,255,Palm Photography,support,Spanish,2026-01-20,Missing feature,negative
+491,256,Martinez Yoga,review,English,2026-07-08,Bugs; Missing feature,negative; positive
+492,257,Blue Door Salon,support,English,2025-12-01,Bugs,negative
+493,257,Blue Door Salon,support,Spanish,2025-11-13,Setup,negative
+494,257,Blue Door Salon,support,English,2026-03-21,Speed,positive
+495,258,Palm Law Office,review,English,2026-09-19,Missing feature,negative
+496,259,Downtown Cleaning,review,English,2026-02-22,Price and billing,negative
+497,259,Downtown Cleaning,survey,English,2026-06-08,Speed,negative
+498,259,Downtown Cleaning,support,Spanish,2026-09-23,Bugs,negative
+499,260,Downtown Auto Repair,review,Spanish,2025-08-08,Setup,negative
+500,260,Downtown Auto Repair,support,English,2026-09-22,Speed,negative
+501,261,Green Leaf Plumbing,support,English,2025-07-29,Setup; Price and billing,negative; positive
+502,261,Green Leaf Plumbing,support,Spanish,2026-01-02,Bugs; Price and billing,negative; positive
+503,261,Green Leaf Plumbing,review,Spanish,2026-12-02,Speed; Missing feature,positive; negative
+504,261,Green Leaf Plumbing,support,mixed,2026-04-25,Support,neutral
+505,263,Lopez Bakery,support,English,2026-11-21,Bugs,negative
+506,263,Lopez Bakery,support,English,2026-05-02,Missing feature,neutral
+507,264,Lopez Yoga,support,Spanish,2026-12-03,Bugs,negative
+508,264,Lopez Yoga,review,English,2026-11-10,Bugs,negative
+509,265,Bayside Photography,survey,mixed,2026-12-11,Support,negative
+510,265,Bayside Photography,support,mixed,2025-09-17,Bugs; Setup,positive; negative
+511,266,Sunrise Landscaping,support,English,2026-07-13,Setup,negative
+512,266,Sunrise Landscaping,support,mixed,2026-07-15,Support,negative
+513,267,Coral Photography,support,English,2026-12-17,Connections; Hard to use,positive; positive
+514,268,Riverside Photography,support,Spanish,2026-02-02,Bugs,negative
+515,268,Riverside Photography,review,English,2026-12-02,Other; Speed,neutral; neutral
+516,268,Riverside Photography,survey,English,2026-02-06,Setup; Missing feature,neutral; negative
+517,268,Riverside Photography,support,English,2026-05-14,Price and billing,negative
+518,269,Bayside Yoga,support,English,2025-07-24,Connections,positive
+519,269,Bayside Yoga,support,English,2025-09-26,Support,negative
+520,269,Bayside Yoga,support,English,2025-08-25,Bugs,neutral
+521,270,Gulf Coast Law Office,review,mixed,2026-03-03,Setup,positive
+522,270,Gulf Coast Law Office,support,English,2026-07-17,Price and billing; Bugs,positive; negative
+523,271,Gulf Coast Pet Care,support,Spanish,2026-05-07,Price and billing; Hard to use,positive; positive
+524,271,Gulf Coast Pet Care,support,English,2026-03-26,Price and billing,positive
+525,272,Lopez Landscaping,support,English,2026-10-09,Bugs,negative
+526,273,Miller Auto Repair,review,English,2026-09-13,Bugs,neutral
+527,273,Miller Auto Repair,survey,English,2026-10-31,Bugs,negative
+528,274,Downtown Salon,support,Spanish,2026-11-01,Support,negative
+529,274,Downtown Salon,review,mixed,2026-11-04,Support; Bugs,negative; neutral
+530,274,Downtown Salon,support,mixed,2026-10-22,Bugs; Speed,negative; negative
+531,275,Downtown Salon,support,English,2026-09-29,Bugs,neutral
+532,275,Downtown Salon,survey,English,2026-09-05,Speed,positive
+533,275,Downtown Salon,support,English,2026-08-08,Connections; Bugs,positive; negative
+534,275,Downtown Salon,review,English,2026-08-16,Support,negative
+535,277,Blue Door Accounting,support,mixed,2025-11-18,Speed; Bugs,neutral; negative
+536,277,Blue Door Accounting,review,Spanish,2025-11-28,Bugs,negative
+537,277,Blue Door Accounting,support,Spanish,2026-07-14,Speed,negative
+538,279,Ana's Law Office,support,mixed,2026-09-04,Connections,negative
+539,280,Green Leaf Landscaping,review,English,2026-05-20,Bugs,negative
+540,280,Green Leaf Landscaping,review,English,2026-10-13,Bugs,negative
+541,281,Green Leaf Bakery,review,English,2026-07-29,Connections,negative
+542,281,Green Leaf Bakery,support,English,2026-08-04,Missing feature,neutral
+543,282,Casa Landscaping,support,English,2026-01-01,Setup,neutral
+544,283,Ana's Photography,support,English,2026-10-19,Price and billing; Bugs,negative; positive
+545,283,Ana's Photography,survey,English,2026-12-08,Connections,positive
+546,283,Ana's Photography,support,English,2026-10-30,Hard to use,negative
+547,283,Ana's Photography,review,English,2026-11-08,Setup,negative
+548,284,Blue Door Accounting,support,English,2025-10-15,Price and billing,negative
+549,284,Blue Door Accounting,support,English,2026-05-14,Bugs,negative
+550,284,Blue Door Accounting,support,English,2026-03-28,Speed; Missing feature,positive; negative
+551,285,Ana's Salon,review,mixed,2026-08-25,Other,negative
+552,285,Ana's Salon,review,English,2026-12-14,Bugs; Speed,negative; positive
+553,285,Ana's Salon,support,Spanish,2026-12-02,Missing feature,negative
+554,287,Lopez Yoga,survey,English,2026-11-18,Speed,negative
+555,288,Sunrise Bakery,review,English,2026-09-04,Speed,neutral
+556,288,Sunrise Bakery,survey,English,2026-08-11,Setup,negative
+557,288,Sunrise Bakery,survey,English,2026-12-03,Connections; Missing feature,negative; positive
+558,290,Martinez Landscaping,support,English,2026-09-23,Speed; Bugs,negative; negative
+559,290,Martinez Landscaping,support,English,2026-03-22,Bugs,negative
+560,291,Bayside Cleaning,review,Spanish,2025-12-20,Price and billing,positive
+561,291,Bayside Cleaning,support,Spanish,2026-08-19,Bugs,negative
+562,291,Bayside Cleaning,review,Spanish,2026-08-21,Speed,neutral
+563,291,Bayside Cleaning,support,English,2026-05-19,Price and billing,neutral
+564,293,Riverside Bakery,support,English,2026-07-20,Bugs,negative
+565,293,Riverside Bakery,support,Spanish,2026-10-28,Bugs,negative
+566,293,Riverside Bakery,support,English,2026-08-27,Bugs,negative
+567,294,Bayside Plumbing,review,Spanish,2026-10-24,Missing feature,negative
+568,294,Bayside Plumbing,review,English,2026-10-11,Missing feature; Connections,negative; negative
+569,294,Bayside Plumbing,review,Spanish,2026-11-25,Price and billing; Bugs,negative; negative
+570,295,Gulf Coast Dental,review,mixed,2026-06-19,Connections,positive
+571,296,Martinez Dental,support,English,2026-09-10,Bugs,neutral
+572,296,Martinez Dental,review,English,2026-07-07,Price and billing,positive
+573,297,Downtown Plumbing,support,Spanish,2026-11-10,Bugs,positive
+574,299,Casa Pet Care,support,mixed,2026-06-12,Price and billing; Missing feature,negative; negative
+575,300,Blue Door Dental,review,English,2026-03-25,Speed,negative
+576,300,Blue Door Dental,review,English,2025-12-10,Setup,negative
+577,301,Palm Law Office,support,English,2026-02-09,Setup,positive
+578,301,Palm Law Office,review,English,2026-06-10,Support,negative
+579,302,Palm Photography,support,English,2026-03-18,Setup,negative
+580,302,Palm Photography,support,mixed,2026-05-02,Connections,positive
+581,303,Martinez Plumbing,review,English,2026-10-23,Bugs,negative
+582,304,Palm Cleaning,review,English,2025-09-16,Speed; Setup,neutral; negative
+583,304,Palm Cleaning,review,Spanish,2026-02-20,Bugs,negative
+584,304,Palm Cleaning,survey,English,2026-08-03,Missing feature,negative
+585,305,Lopez Law Office,review,English,2026-06-28,Bugs,negative
+586,306,Coral Salon,support,English,2026-04-04,Price and billing,negative
+587,306,Coral Salon,survey,Spanish,2025-08-22,Setup,neutral
+588,306,Coral Salon,support,English,2026-11-09,Price and billing; Missing feature,positive; negative
+589,306,Coral Salon,support,English,2026-04-05,Connections,negative
+590,307,Riverside Yoga,support,English,2026-04-22,Speed,neutral
+591,308,Ana's Yoga,support,English,2026-06-08,Bugs; Price and billing,neutral; neutral
+592,308,Ana's Yoga,review,English,2026-06-09,Other,neutral
+593,309,Miller Yoga,support,English,2025-12-24,Bugs,positive
+594,310,Palm Salon,support,Spanish,2026-02-25,Other,negative
+595,310,Palm Salon,survey,English,2025-11-19,Setup; Connections,negative; negative
+596,310,Palm Salon,survey,English,2026-12-18,Missing feature,negative
+597,311,Green Leaf Cleaning,support,English,2026-08-13,Bugs,negative
+598,313,Green Leaf Law Office,review,English,2026-11-04,Bugs,negative
+599,313,Green Leaf Law Office,support,English,2026-07-03,Price and billing,negative
+600,313,Green Leaf Law Office,review,mixed,2026-08-31,Support,negative
+601,313,Green Leaf Law Office,review,English,2026-12-14,Speed,negative
+602,314,Ana's Dental,support,English,2026-09-05,Bugs,negative
+603,314,Ana's Dental,support,English,2026-11-14,Price and billing; Missing feature,negative; positive
+604,315,Green Leaf Landscaping,support,English,2026-11-21,Speed; Bugs,positive; positive
+605,316,Bayside Plumbing,review,mixed,2026-06-28,Connections,negative
+606,316,Bayside Plumbing,support,English,2026-12-09,Bugs,positive
+607,317,Ana's Cleaning,support,English,2026-11-26,Missing feature,negative
+608,317,Ana's Cleaning,support,Spanish,2026-11-13,Speed,negative
+609,317,Ana's Cleaning,support,English,2026-11-28,Bugs; Missing feature,negative; neutral
+610,317,Ana's Cleaning,support,English,2026-12-12,Bugs,negative
+611,319,Riverside Landscaping,review,Spanish,2026-02-15,Hard to use,negative
+612,320,Gulf Coast Salon,support,Spanish,2026-04-15,Missing feature; Bugs,neutral; neutral
+613,320,Gulf Coast Salon,review,English,2026-03-20,Bugs,negative
+614,320,Gulf Coast Salon,support,English,2026-11-20,Price and billing; Speed,negative; negative
+615,320,Gulf Coast Salon,review,English,2026-12-09,Price and billing,negative
+616,321,Coral Yoga,survey,Spanish,2026-05-19,Bugs,positive
+617,322,Blue Door Auto Repair,review,English,2026-07-26,Support,negative
+618,323,Riverside Pet Care,support,English,2025-10-27,Bugs; Hard to use,negative; negative
+619,324,Lopez Photography,review,Spanish,2025-12-20,Setup,positive
+620,324,Lopez Photography,support,Spanish,2026-06-25,Speed,neutral
+621,325,Riverside Law Office,support,Spanish,2025-09-04,Speed; Missing feature,positive; neutral
+622,326,Palm Photography,support,English,2026-02-10,Setup; Missing feature,negative; positive
+623,326,Palm Photography,support,English,2026-01-06,Setup,positive
+624,326,Palm Photography,survey,English,2026-01-30,Bugs; Missing feature,neutral; neutral
+625,326,Palm Photography,support,English,2026-10-19,Price and billing; Support,negative; negative
+626,327,Lopez Auto Repair,support,mixed,2026-12-02,Missing feature,negative
+627,327,Lopez Auto Repair,support,Spanish,2026-09-01,Connections,negative
+628,327,Lopez Auto Repair,support,English,2026-09-05,Price and billing; Bugs,negative; negative
+629,328,Blue Door Landscaping,support,Spanish,2026-03-30,Missing feature,neutral
+630,328,Blue Door Landscaping,survey,English,2026-05-22,Support,negative
+631,328,Blue Door Landscaping,support,English,2026-06-21,Speed,negative
+632,329,Casa Auto Repair,support,English,2025-10-08,Missing feature,negative
+633,330,Lopez Plumbing,support,English,2026-09-29,Missing feature; Bugs,positive; negative
+634,331,Gulf Coast Auto Repair,support,English,2026-01-07,Speed; Price and billing,negative; negative
+635,331,Gulf Coast Auto Repair,support,English,2026-02-15,Speed; Setup,negative; neutral
+636,331,Gulf Coast Auto Repair,support,Spanish,2026-05-08,Support,negative
+637,331,Gulf Coast Auto Repair,support,English,2026-10-04,Missing feature,positive
+638,332,Downtown Plumbing,review,Spanish,2026-09-22,Connections,positive
+639,332,Downtown Plumbing,support,English,2025-12-30,Support,negative
+640,332,Downtown Plumbing,support,English,2026-08-18,Speed,neutral
+641,333,Coral Plumbing,support,English,2026-12-11,Bugs,neutral
+642,333,Coral Plumbing,review,English,2026-11-15,Speed,negative
+643,333,Coral Plumbing,review,English,2026-11-06,Setup,negative
+644,334,Lopez Dental,support,English,2026-11-05,Support; Speed,positive; negative
+645,334,Lopez Dental,review,English,2026-12-01,Speed,negative
+646,335,Bayside Photography,support,English,2026-01-14,Price and billing,positive
+647,335,Bayside Photography,support,English,2026-10-19,Speed; Missing feature,negative; negative
+648,336,Bayside Law Office,review,English,2026-05-08,Connections,negative
+649,336,Bayside Law Office,review,Spanish,2026-06-04,Price and billing; Bugs,positive; negative
+650,336,Bayside Law Office,support,Spanish,2025-12-21,Speed,negative
+651,337,Gulf Coast Dental,review,English,2026-08-19,Setup; Missing feature,negative; negative
+652,337,Gulf Coast Dental,support,Spanish,2026-08-12,Speed,negative
+653,337,Gulf Coast Dental,review,mixed,2026-11-24,Support,negative
+654,337,Gulf Coast Dental,support,Spanish,2026-11-26,Bugs,positive
+655,338,Blue Door Salon,review,English,2026-09-16,Price and billing,positive
+656,338,Blue Door Salon,support,English,2026-09-26,Speed,negative
+657,339,Ana's Yoga,support,Spanish,2026-10-26,Hard to use,negative
+658,339,Ana's Yoga,review,English,2026-11-16,Speed,positive
+659,339,Ana's Yoga,support,English,2026-06-21,Setup,positive
+660,340,Riverside Auto Repair,review,English,2026-12-10,Support,negative
+661,340,Riverside Auto Repair,support,English,2026-12-09,Other; Support,negative; neutral
+662,341,Green Leaf Photography,support,Spanish,2025-10-16,Setup,positive
+663,341,Green Leaf Photography,support,Spanish,2026-10-17,Bugs; Missing feature,positive; negative
+664,342,Riverside Salon,support,English,2026-12-06,Speed,negative
+665,342,Riverside Salon,review,Spanish,2026-09-17,Support,neutral
+666,343,Miller Salon,survey,English,2026-05-15,Speed,negative
+667,343,Miller Salon,support,English,2026-08-16,Missing feature; Hard to use,positive; negative
+668,344,Green Leaf Salon,support,mixed,2026-12-09,Connections,negative
+669,344,Green Leaf Salon,support,Spanish,2026-11-29,Bugs,negative
+670,344,Green Leaf Salon,review,mixed,2026-11-02,Connections,positive
+671,344,Green Leaf Salon,review,English,2026-10-25,Bugs; Missing feature,negative; negative
+672,345,Coral Plumbing,review,English,2025-10-09,Bugs,neutral
+673,346,Sunrise Salon,support,English,2026-09-25,Bugs,negative
+674,346,Sunrise Salon,support,English,2026-09-25,Price and billing,neutral
+675,347,Martinez Bakery,review,Spanish,2026-10-14,Connections; Speed,negative; neutral
+676,348,Blue Door Accounting,support,English,2026-09-16,Missing feature,neutral
+677,348,Blue Door Accounting,support,Spanish,2026-11-05,Connections,positive
+678,348,Blue Door Accounting,support,Spanish,2026-10-12,Missing feature,negative
+679,349,Bayside Dental,support,Spanish,2026-04-02,Missing feature,negative
+680,349,Bayside Dental,survey,mixed,2026-04-09,Bugs,negative
+681,350,Coral Accounting,review,mixed,2026-12-13,Bugs,negative
+682,350,Coral Accounting,support,Spanish,2026-11-08,Bugs,positive
+683,351,Lopez Law Office,review,English,2026-04-04,Price and billing; Missing feature,negative; neutral
+684,351,Lopez Law Office,support,English,2026-11-30,Bugs,positive
+685,352,Lopez Accounting,survey,English,2026-04-15,Setup,negative
+686,353,Downtown Plumbing,survey,English,2026-07-03,Speed,negative
+687,353,Downtown Plumbing,support,English,2026-08-23,Bugs,neutral
+688,353,Downtown Plumbing,support,English,2026-11-09,Price and billing,negative
+689,354,Downtown Yoga,support,mixed,2026-08-05,Price and billing,negative
+690,354,Downtown Yoga,support,English,2026-11-20,Connections,negative
+691,354,Downtown Yoga,survey,English,2026-09-01,Price and billing,negative
+692,354,Downtown Yoga,support,English,2026-08-29,Bugs,negative
+693,355,Green Leaf Yoga,review,English,2026-10-29,Hard to use; Bugs,negative; neutral
+694,355,Green Leaf Yoga,support,English,2026-09-07,Missing feature; Speed,negative; negative
+695,355,Green Leaf Yoga,support,English,2026-09-28,Bugs; Connections,neutral; negative
+696,356,Downtown Auto Repair,review,English,2025-12-16,Speed; Bugs,neutral; negative
+697,356,Downtown Auto Repair,review,Spanish,2025-09-27,Setup,negative
+698,356,Downtown Auto Repair,review,English,2026-02-01,Bugs,positive
+699,357,Bayside Auto Repair,support,Spanish,2026-11-16,Speed,positive
+700,357,Bayside Auto Repair,support,Spanish,2026-11-27,Speed,negative
+701,357,Bayside Auto Repair,survey,English,2026-09-09,Price and billing,negative
+702,359,Ana's Accounting,support,English,2026-12-06,Missing feature,negative
+703,359,Ana's Accounting,survey,English,2026-11-28,Support,negative
+704,361,Gulf Coast Bakery,support,mixed,2026-11-27,Price and billing,negative
+705,361,Gulf Coast Bakery,survey,mixed,2026-10-30,Hard to use,negative
+706,363,Ana's Dental,survey,English,2026-07-25,Setup,negative
+707,364,Casa Dental,review,Spanish,2026-11-04,Connections; Bugs,positive; negative
+708,364,Casa Dental,support,English,2026-12-17,Missing feature,negative
+709,365,Downtown Law Office,support,mixed,2026-11-19,Speed,positive
+710,366,Blue Door Plumbing,support,English,2026-08-29,Missing feature,negative
+711,368,Blue Door Law Office,survey,Spanish,2026-11-16,Missing feature; Price and billing,positive; negative
+712,368,Blue Door Law Office,support,Spanish,2026-10-23,Hard to use,negative
+713,369,Green Leaf Law Office,support,English,2026-04-07,Bugs; Missing feature,negative; negative
+714,369,Green Leaf Law Office,support,English,2026-04-25,Bugs; Connections,negative; negative
+715,370,Sunrise Law Office,survey,Spanish,2026-11-03,Bugs,positive
+716,370,Sunrise Law Office,support,English,2026-11-29,Bugs; Speed,negative; negative
+717,371,Downtown Salon,support,English,2026-06-10,Price and billing,negative
+718,371,Downtown Salon,support,English,2026-07-24,Support; Bugs,neutral; negative
+719,372,Coral Salon,support,Spanish,2026-12-16,Speed,positive
+720,372,Coral Salon,support,English,2026-09-23,Support,negative
+721,372,Coral Salon,support,English,2026-04-07,Price and billing,neutral
+722,373,Martinez Plumbing,support,English,2026-05-30,Bugs,neutral
+723,373,Martinez Plumbing,support,English,2026-07-29,Bugs,negative
+724,373,Martinez Plumbing,survey,English,2026-05-25,Setup,negative
+725,374,Palm Accounting,review,Spanish,2026-01-18,Speed,positive
+726,376,Ana's Accounting,review,English,2026-12-14,Missing feature,negative
+727,376,Ana's Accounting,review,English,2026-12-06,Missing feature,negative
+728,376,Ana's Accounting,support,English,2026-11-30,Setup,negative
+729,376,Ana's Accounting,review,English,2026-12-03,Connections,negative
+730,377,Miller Yoga,review,English,2026-04-27,Hard to use,positive
+731,377,Miller Yoga,survey,Spanish,2026-10-30,Bugs,negative
+732,378,Casa Dental,support,Spanish,2026-12-13,Other,neutral
+733,379,Riverside Auto Repair,support,Spanish,2026-04-07,Connections,positive
+734,379,Riverside Auto Repair,support,Spanish,2026-01-16,Support; Setup,neutral; neutral
+735,381,Sunrise Landscaping,support,English,2026-05-23,Missing feature; Bugs,negative; negative
+736,382,Downtown Salon,review,English,2026-08-30,Speed; Hard to use,neutral; negative
+737,383,Ana's Law Office,review,Spanish,2026-07-20,Bugs,negative
+738,384,Palm Accounting,support,Spanish,2026-10-18,Price and billing,negative
+739,384,Palm Accounting,support,Spanish,2026-10-23,Bugs; Price and billing,neutral; negative
+740,384,Palm Accounting,review,English,2026-11-14,Missing feature,negative
+741,385,Green Leaf Accounting,survey,English,2026-10-24,Connections,neutral
+742,385,Green Leaf Accounting,support,English,2026-09-04,Price and billing,neutral
+743,385,Green Leaf Accounting,support,English,2026-08-07,Other; Support,neutral; negative
+744,386,Ana's Photography,support,English,2026-03-17,Bugs,positive
+745,386,Ana's Photography,review,English,2026-05-27,Price and billing; Speed,negative; negative
+746,386,Ana's Photography,support,Spanish,2026-05-07,Bugs,negative
+747,386,Ana's Photography,support,English,2026-09-16,Missing feature; Speed,negative; positive
+748,387,Palm Cleaning,support,English,2026-04-25,Bugs,neutral
+749,387,Palm Cleaning,support,English,2026-06-19,Price and billing,negative
+750,387,Palm Cleaning,survey,English,2026-09-27,Price and billing; Other,positive; negative
+751,387,Palm Cleaning,support,mixed,2026-12-01,Price and billing; Hard to use,positive; negative
+752,388,Coral Landscaping,support,English,2026-07-27,Missing feature,negative
+753,388,Coral Landscaping,support,English,2025-11-26,Missing feature; Bugs,neutral; negative
+754,389,Downtown Salon,support,Spanish,2025-08-12,Setup,negative
+755,389,Downtown Salon,support,Spanish,2025-08-28,Missing feature,positive
+756,389,Downtown Salon,support,English,2026-08-28,Missing feature; Other,negative; neutral
+757,389,Downtown Salon,survey,English,2026-12-11,Hard to use,positive
+758,391,Palm Dental,support,English,2026-05-04,Setup; Support,neutral; negative
+759,391,Palm Dental,support,English,2026-04-02,Setup; Speed,negative; neutral
+760,393,Sunrise Salon,support,English,2026-11-21,Connections; Bugs,negative; positive
+761,393,Sunrise Salon,survey,English,2026-10-04,Setup,negative
+762,393,Sunrise Salon,review,English,2026-11-11,Hard to use; Other,positive; positive
+763,393,Sunrise Salon,review,English,2026-10-29,Speed; Bugs,negative; neutral
+764,394,Downtown Plumbing,survey,English,2026-12-17,Bugs; Support,positive; negative
+765,394,Downtown Plumbing,support,English,2026-11-01,Bugs,neutral
+766,394,Downtown Plumbing,support,Spanish,2026-12-10,Price and billing; Hard to use,negative; negative
+767,394,Downtown Plumbing,support,Spanish,2026-12-15,Bugs,negative
+768,395,Blue Door Salon,support,English,2026-06-22,Hard to use,positive
+769,395,Blue Door Salon,support,English,2026-08-27,Hard to use,positive
+770,396,Gulf Coast Dental,review,mixed,2026-10-06,Hard to use,negative
+771,396,Gulf Coast Dental,support,English,2026-10-20,Price and billing,negative
+772,397,Riverside Law Office,review,English,2026-04-11,Price and billing,neutral
+773,397,Riverside Law Office,support,English,2025-12-17,Connections,negative
+774,397,Riverside Law Office,support,English,2025-12-18,Speed,positive
+775,397,Riverside Law Office,support,English,2025-12-08,Setup,negative
+776,398,Ana's Bakery,support,English,2026-08-03,Bugs,neutral
+777,398,Ana's Bakery,support,English,2026-09-04,Bugs,negative
+778,399,Bayside Cleaning,support,English,2026-09-26,Other,negative
+779,399,Bayside Cleaning,support,Spanish,2026-10-04,Missing feature,positive
+780,400,Green Leaf Pet Care,survey,English,2026-09-27,Support,negative
+781,400,Green Leaf Pet Care,survey,Spanish,2025-11-20,Hard to use; Bugs,negative; negative
+782,401,Sunrise Bakery,support,English,2026-10-07,Speed; Connections,positive; positive
+783,402,Ana's Auto Repair,support,English,2025-11-06,Bugs,positive
+784,402,Ana's Auto Repair,support,English,2026-05-31,Bugs,neutral
+785,403,Ana's Dental,support,English,2026-11-10,Bugs,negative
+786,403,Ana's Dental,survey,Spanish,2026-09-15,Speed,positive
+787,403,Ana's Dental,support,Spanish,2026-07-24,Bugs,negative
+788,403,Ana's Dental,support,mixed,2026-04-15,Missing feature,positive
+789,404,Riverside Salon,survey,English,2026-11-03,Price and billing,negative
+790,405,Coral Cleaning,support,mixed,2026-07-25,Support,negative
+791,405,Coral Cleaning,support,English,2026-09-06,Speed,neutral
+792,406,Riverside Auto Repair,support,Spanish,2026-07-09,Missing feature,negative
+793,406,Riverside Auto Repair,support,English,2026-03-25,Other,positive
+794,407,Coral Law Office,review,English,2026-11-11,Bugs; Hard to use,neutral; negative
+795,407,Coral Law Office,support,English,2026-12-02,Price and billing; Missing feature,negative; negative
+796,407,Coral Law Office,support,English,2026-06-29,Bugs,negative
+797,407,Coral Law Office,support,Spanish,2026-06-10,Setup,negative
+798,408,Ana's Photography,support,English,2026-07-16,Setup,negative
+799,408,Ana's Photography,review,English,2026-11-13,Price and billing,negative
+800,409,Coral Bakery,support,English,2026-11-11,Price and billing,negative
+801,410,Casa Yoga,support,English,2026-08-18,Bugs; Speed,positive; negative
+802,411,Downtown Plumbing,review,English,2026-07-06,Bugs,negative
+803,411,Downtown Plumbing,survey,English,2025-12-30,Speed,negative
+804,412,Palm Salon,review,English,2026-01-19,Bugs,negative
+805,412,Palm Salon,support,English,2025-10-06,Bugs,positive
+806,412,Palm Salon,review,English,2026-09-28,Bugs,negative
+807,414,Miller Law Office,support,English,2026-04-20,Missing feature; Bugs,negative; negative
+808,416,Blue Door Pet Care,survey,English,2026-02-01,Missing feature,negative
+809,416,Blue Door Pet Care,support,English,2026-07-01,Bugs,positive
+810,416,Blue Door Pet Care,support,mixed,2026-01-03,Bugs; Support,negative; positive
+811,417,Riverside Salon,survey,mixed,2026-05-15,Price and billing,neutral
+812,417,Riverside Salon,support,English,2026-12-06,Bugs; Missing feature,negative; negative
+813,418,Ana's Plumbing,survey,Spanish,2025-11-25,Setup,negative
+814,420,Casa Landscaping,support,Spanish,2026-05-20,Missing feature,negative
+815,420,Casa Landscaping,support,English,2026-08-27,Bugs; Speed,negative; negative
+816,421,Bayside Cleaning,support,Spanish,2026-12-02,Support,negative
+817,421,Bayside Cleaning,review,English,2026-11-27,Bugs,negative
+818,421,Bayside Cleaning,support,English,2026-10-26,Bugs,neutral
+819,422,Miller Accounting,review,Spanish,2026-09-05,Missing feature; Bugs,negative; negative
+820,423,Miller Pet Care,review,English,2026-11-26,Bugs,positive
+821,423,Miller Pet Care,review,English,2026-10-01,Hard to use,neutral
+822,424,Coral Photography,support,Spanish,2026-01-19,Hard to use,neutral
+823,424,Coral Photography,support,English,2026-02-22,Support,positive
+824,425,Lopez Photography,survey,English,2026-11-25,Missing feature,negative
+825,425,Lopez Photography,review,English,2026-10-06,Missing feature; Hard to use,negative; negative
+826,426,Palm Salon,survey,English,2026-08-15,Bugs; Speed,negative; negative
+827,427,Gulf Coast Cleaning,survey,English,2026-06-14,Price and billing,negative
+828,427,Gulf Coast Cleaning,review,English,2026-08-25,Speed; Bugs,positive; positive
+829,427,Gulf Coast Cleaning,survey,English,2026-01-31,Support,negative
+830,428,Ana's Bakery,support,Spanish,2026-07-02,Missing feature; Bugs,negative; negative
+831,428,Ana's Bakery,support,English,2026-07-25,Missing feature,neutral
+832,429,Sunrise Landscaping,support,English,2026-08-21,Bugs,negative
+833,429,Sunrise Landscaping,support,mixed,2026-11-20,Speed; Hard to use,positive; negative
+834,430,Ana's Bakery,review,English,2026-06-22,Setup,negative
+835,430,Ana's Bakery,review,Spanish,2026-07-18,Bugs,neutral
+836,430,Ana's Bakery,survey,English,2026-08-01,Bugs; Setup,negative; positive
+837,431,Riverside Accounting,survey,mixed,2025-09-10,Bugs; Setup,negative; negative
+838,431,Riverside Accounting,review,Spanish,2026-05-18,Support; Bugs,positive; negative
+839,432,Casa Bakery,review,Spanish,2026-07-25,Support,positive
+840,432,Casa Bakery,support,Spanish,2026-08-01,Bugs,neutral
+841,432,Casa Bakery,support,English,2026-10-06,Other,negative
+842,432,Casa Bakery,review,English,2026-06-03,Connections,negative
+843,433,Blue Door Landscaping,support,English,2026-11-15,Bugs,neutral
+844,433,Blue Door Landscaping,support,English,2026-12-20,Bugs,positive
+845,433,Blue Door Landscaping,review,English,2026-11-20,Price and billing,negative
+846,433,Blue Door Landscaping,review,English,2026-11-29,Missing feature,positive
+847,434,Miller Pet Care,support,English,2025-09-02,Price and billing,positive
+848,434,Miller Pet Care,support,English,2025-10-09,Bugs,neutral
+849,434,Miller Pet Care,support,Spanish,2026-09-09,Speed; Support,negative; negative
+850,434,Miller Pet Care,support,English,2026-11-12,Speed,positive
+851,435,Miller Photography,support,English,2026-10-11,Hard to use,negative
+852,435,Miller Photography,review,Spanish,2026-08-23,Other,negative
+853,435,Miller Photography,review,English,2026-04-01,Missing feature,positive
+854,436,Martinez Salon,review,English,2025-11-19,Support,negative
+855,436,Martinez Salon,survey,English,2025-08-01,Speed,negative
+856,437,Ana's Accounting,support,English,2026-07-30,Setup,negative
+857,438,Riverside Accounting,support,English,2025-11-20,Other; Bugs,positive; negative
+858,438,Riverside Accounting,support,English,2026-12-05,Hard to use,negative
+859,438,Riverside Accounting,support,English,2026-08-11,Other,negative
+860,439,Sunrise Dental,review,English,2026-07-15,Bugs,negative
+861,439,Sunrise Dental,support,Spanish,2026-08-30,Missing feature,negative
+862,441,Palm Bakery,support,Spanish,2026-11-12,Setup; Support,negative; positive
+863,441,Palm Bakery,support,English,2026-11-21,Setup,neutral
+864,441,Palm Bakery,support,English,2026-12-09,Speed,negative
+865,442,Palm Bakery,survey,English,2026-04-21,Bugs,negative
+866,442,Palm Bakery,review,Spanish,2026-03-06,Speed; Bugs,negative; positive
+867,442,Palm Bakery,support,English,2026-05-31,Support; Speed,positive; negative
+868,443,Bayside Cleaning,survey,Spanish,2026-11-18,Support,negative
+869,443,Bayside Cleaning,support,Spanish,2026-11-25,Bugs,negative
+870,443,Bayside Cleaning,support,Spanish,2026-10-03,Speed,negative
+871,444,Palm Cleaning,survey,Spanish,2026-08-29,Price and billing,positive
+872,444,Palm Cleaning,support,English,2026-11-10,Missing feature,negative
+873,444,Palm Cleaning,support,English,2026-11-12,Missing feature,negative
+874,445,Lopez Bakery,support,Spanish,2026-10-02,Missing feature,negative
+875,446,Gulf Coast Landscaping,support,English,2025-08-23,Setup; Price and billing,negative; neutral
+876,446,Gulf Coast Landscaping,support,English,2026-08-06,Bugs; Support,negative; negative
+877,447,Coral Cleaning,support,English,2026-10-23,Speed; Bugs,negative; negative
+878,447,Coral Cleaning,support,English,2026-10-05,Bugs,negative
+879,447,Coral Cleaning,support,mixed,2026-11-27,Speed,negative
+880,448,Miller Dental,survey,English,2026-10-09,Bugs,positive
+881,449,Sunrise Auto Repair,support,English,2025-10-18,Connections; Setup,neutral; positive
+882,449,Sunrise Auto Repair,support,English,2026-08-31,Bugs,neutral
+883,449,Sunrise Auto Repair,review,English,2025-11-17,Setup,negative
+884,450,Palm Bakery,support,English,2026-11-08,Speed,negative
+885,451,Gulf Coast Yoga,support,English,2026-11-20,Bugs,negative
+886,452,Sunrise Yoga,support,English,2026-11-13,Bugs,negative
+887,452,Sunrise Yoga,survey,Spanish,2026-12-11,Bugs,negative
+888,453,Miller Pet Care,support,English,2026-12-07,Price and billing,negative
+889,454,Sunrise Law Office,support,English,2026-11-20,Connections,positive
+890,455,Casa Salon,support,Spanish,2025-08-29,Missing feature,neutral
+891,455,Casa Salon,survey,English,2025-08-31,Setup; Bugs,negative; positive
+892,457,Coral Dental,review,English,2026-04-12,Price and billing; Bugs,negative; positive
+893,457,Coral Dental,support,English,2026-04-17,Hard to use,negative
+894,458,Gulf Coast Auto Repair,support,English,2026-10-13,Missing feature,negative
+895,458,Gulf Coast Auto Repair,support,English,2026-10-23,Speed,positive
+896,458,Gulf Coast Auto Repair,support,English,2026-12-18,Other,neutral
+897,459,Casa Dental,support,mixed,2026-05-29,Missing feature,neutral
+898,459,Casa Dental,review,Spanish,2026-09-22,Support,negative
+899,459,Casa Dental,support,English,2026-10-09,Bugs,negative
+900,461,Lopez Pet Care,review,English,2026-01-20,Setup; Missing feature,negative; positive
+901,461,Lopez Pet Care,support,English,2026-12-16,Bugs,negative
+902,462,Riverside Salon,review,Spanish,2026-01-20,Support,positive
+903,462,Riverside Salon,review,English,2026-06-14,Hard to use; Connections,negative; negative
+904,463,Coral Cleaning,support,English,2026-12-20,Missing feature; Bugs,negative; negative
+905,463,Coral Cleaning,support,English,2026-08-26,Setup,negative
+906,464,Green Leaf Accounting,support,English,2026-07-15,Price and billing,negative
+907,465,Bayside Pet Care,support,English,2026-10-29,Bugs,positive
+908,466,Downtown Accounting,support,English,2026-09-12,Support,negative
+909,467,Sunrise Yoga,support,English,2026-08-02,Hard to use,positive
+910,469,Downtown Accounting,support,English,2026-06-18,Speed; Bugs,positive; negative
+911,470,Coral Salon,review,mixed,2026-08-21,Bugs,negative
+912,470,Coral Salon,review,English,2026-12-09,Support; Missing feature,positive; neutral
+913,470,Coral Salon,review,English,2026-11-15,Price and billing,positive
+914,471,Casa Cleaning,review,English,2025-09-25,Other,positive
+915,471,Casa Cleaning,survey,English,2026-01-06,Bugs,neutral
+916,472,Martinez Photography,support,English,2026-08-10,Bugs,negative
+917,472,Martinez Photography,support,English,2026-05-09,Other; Connections,neutral; negative
+918,473,Bayside Plumbing,support,English,2026-12-05,Bugs; Setup,positive; neutral
+919,474,Martinez Law Office,survey,English,2026-08-31,Support,positive
+920,474,Martinez Law Office,support,English,2026-11-12,Hard to use,positive
+921,474,Martinez Law Office,support,mixed,2026-08-28,Missing feature,negative
+922,474,Martinez Law Office,review,English,2026-08-09,Setup,neutral
+923,475,Gulf Coast Plumbing,survey,English,2026-02-27,Support,neutral
+924,475,Gulf Coast Plumbing,support,English,2026-09-09,Price and billing,negative
+925,475,Gulf Coast Plumbing,support,English,2025-10-03,Setup; Bugs,neutral; positive
+926,476,Martinez Auto Repair,support,English,2026-11-06,Price and billing; Bugs,negative; negative
+927,476,Martinez Auto Repair,support,English,2025-12-31,Hard to use,positive
+928,477,Blue Door Law Office,survey,mixed,2026-12-13,Bugs,negative
+929,477,Blue Door Law Office,review,English,2026-04-17,Price and billing,positive
+930,477,Blue Door Law Office,support,English,2026-07-02,Speed,negative
+931,479,Gulf Coast Law Office,support,English,2026-08-25,Speed; Bugs,neutral; negative
+932,479,Gulf Coast Law Office,support,English,2026-02-19,Bugs; Setup,negative; negative
+933,479,Gulf Coast Law Office,support,English,2026-09-19,Support,negative
+934,480,Downtown Bakery,support,Spanish,2026-10-27,Speed; Hard to use,negative; neutral
+935,481,Blue Door Auto Repair,review,English,2026-08-18,Speed,negative
+936,482,Riverside Law Office,support,English,2026-01-15,Support,negative
+937,482,Riverside Law Office,support,English,2025-09-24,Missing feature,negative
+938,483,Palm Cleaning,support,English,2026-10-02,Bugs,negative
+939,483,Palm Cleaning,support,English,2025-07-10,Setup,negative
+940,483,Palm Cleaning,support,Spanish,2025-08-03,Bugs; Setup,neutral; negative
+941,485,Casa Cleaning,support,English,2026-11-19,Bugs,positive
+942,485,Casa Cleaning,review,English,2026-11-03,Missing feature,negative
+943,485,Casa Cleaning,support,Spanish,2026-09-04,Speed,positive
+944,486,Lopez Salon,review,English,2026-07-19,Bugs; Connections,positive; neutral
+945,486,Lopez Salon,survey,English,2026-08-19,Missing feature,negative
+946,486,Lopez Salon,survey,English,2026-06-04,Bugs; Other,negative; positive
+947,487,Blue Door Accounting,review,English,2026-09-20,Hard to use; Bugs,negative; negative
+948,487,Blue Door Accounting,support,Spanish,2026-11-18,Missing feature,negative
+949,487,Blue Door Accounting,support,English,2026-11-27,Speed,negative
+950,488,Martinez Accounting,support,English,2026-04-03,Missing feature; Bugs,neutral; positive
+951,488,Martinez Accounting,support,English,2025-09-20,Hard to use; Bugs,negative; negative
+952,489,Downtown Auto Repair,survey,English,2026-11-24,Support,positive
+953,489,Downtown Auto Repair,support,English,2026-06-09,Support; Setup,negative; negative
+954,490,Casa Dental,support,English,2026-06-26,Price and billing,neutral
+955,490,Casa Dental,review,English,2026-11-03,Missing feature,negative
+956,490,Casa Dental,support,English,2026-08-29,Support,negative
+957,492,Sunrise Law Office,review,English,2026-06-27,Connections,negative
+958,492,Sunrise Law Office,support,English,2026-04-07,Missing feature,negative
+959,492,Sunrise Law Office,survey,English,2026-03-18,Price and billing,negative
+960,493,Downtown Bakery,support,mixed,2026-11-08,Missing feature; Other,negative; negative
+961,494,Coral Accounting,support,mixed,2026-11-17,Missing feature,positive
+962,494,Coral Accounting,survey,Spanish,2026-09-26,Bugs,neutral
+963,495,Sunrise Accounting,support,Spanish,2026-08-25,Support,negative
+964,496,Lopez Yoga,support,English,2026-07-13,Price and billing,positive
+965,496,Lopez Yoga,review,Spanish,2026-10-11,Speed,negative
+966,497,Ana's Law Office,support,English,2026-03-13,Connections; Price and billing,negative; negative
+967,497,Ana's Law Office,support,English,2026-08-27,Speed,negative
+968,497,Ana's Law Office,support,English,2025-10-24,Setup; Support,negative; negative
+969,498,Casa Salon,review,English,2026-03-24,Speed; Bugs,negative; negative
+970,500,Casa Yoga,review,mixed,2026-07-19,Bugs,negative
+971,500,Casa Yoga,survey,English,2026-09-04,Speed,positive
