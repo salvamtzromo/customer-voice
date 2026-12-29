@@ -69,7 +69,8 @@ CHANGES = {
     ],
 }
 BOTH = [
-    ("Demo with made-up data", "Online demo with made-up data. Nothing is sent"),
+    ('<span class="demo">Demo with made-up data</span>',
+     '<span class="demo by">Made-up data, nothing is sent. Built by <a href="https://github.com/salvamtzromo/customer-voice">Salvador Martinez Romo</a></span>'),
     ('<script src="/static/common.js"></script>', '<script src="static/common.js"></script>\n<script src="static/demo.js"></script>'),
     ('href="/static/style.css"', 'href="static/style.css"'),
     ('href="/inbox"', 'href="inbox.html"'),

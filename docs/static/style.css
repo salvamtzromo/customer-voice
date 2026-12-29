@@ -24,6 +24,7 @@ ul { list-style: none; }
 .menu a[aria-current] { color: #fff; border-color: #fff; }
 body.wide .menu .wrap { max-width: none; padding: 0 22px; }
 .menu .demo { margin-left: auto; font-size: 14px; color: #aaa3d6; }
+.menu .by a { display: inline; height: auto; border: 0; color: #fff; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
 
 /* Buttons and boxes to write in */
 button { font: inherit; color: inherit; cursor: pointer; }
@@ -129,6 +130,8 @@ footer { color: var(--soft); font-size: 14px; max-width: 48em; padding: 28px 0 6
 @media (max-width: 860px) {
   .wrap { padding: 0 18px; }
   .menu .demo { display: none; }
+  .menu .wrap:has(.by) { flex-wrap: wrap; height: auto; gap: 0 28px; }
+  .menu .by { display: block; width: 100%; margin: 0; padding: 8px 0 12px; }
   .answer .top { grid-template-columns: 1fr; gap: 36px; padding: 40px 0; }
   .dots { gap: 28px; }
   .dots .grid { grid-template-columns: repeat(10, 10px); gap: 5px; }
