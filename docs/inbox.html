@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inbox | Customer Voice</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body class="wide">
+<nav class="menu"><div class="wrap">
+  <strong>Customer Voice</strong><a href="./">Dashboard</a><a href="inbox.html" aria-current="page">Inbox</a>
+  <span class="demo">Online demo with made-up data. Nothing is sent</span>
+</div></nav>
+<div class="inbox">
+  <div class="list-side">
+    <div class="list-top">
+      <h2 id="summary">Loading</h2>
+      <p class="soft small" id="score"></p>
+      <div class="filters">
+        <select id="when" aria-label="When"><option value="48">48 hours</option><option value="168" selected>7 days</option><option value="0">Any time</option></select>
+        <select id="status" aria-label="Status"><option value="all">All</option><option value="new">New</option><option value="answered">Answered</option><option value="fixed">Fixed</option></select>
+        <select id="order" aria-label="Order"><option value="newest">Newest</option><option value="risk">Highest risk</option></select>
+      </div>
+      <div class="buttons"><button class="link-button small" id="new-button" aria-expanded="false">Send a test complaint</button></div>
+      <form id="new" hidden>
+        <label>Customer<select id="customer" required></select></label>
+        <label>What they say, in English or Spanish<textarea id="text" maxlength="3000" style="min-height:90px" required></textarea></label>
+        <div class="buttons"><button class="main-button">Send</button></div>
+        <p class="small" id="new-status" role="status"></p>
+      </form>
+    </div>
+    <div id="list"></div>
+  </div>
+  <main class="detail" id="detail"><p class="soft">Choose a complaint to read it and see the drafts.</p></main>
+</div>
+
+<script src="static/common.js"></script>
+<script src="static/demo.js"></script>
+<script>
+const REPLY_HOURS = 24, FIX_HOURS = 48;
+let items = [], openId = null, allProblems = [];
+
+const hoursBetween = (a, b) => (new Date(b) - new Date(a)) / 3600000;
+const age = item => hoursBetween(item.sent_at, new Date());
+function long(hours) {
+  if (hours < 1) return Math.max(1, Math.round(hours * 60)) + " min";
+  if (hours < 48) return Math.round(hours) + (Math.round(hours) === 1 ? " hour" : " hours");
+  return Math.round(hours / 24) + " days";
+}
+
+// The two clocks: reply in 24 hours, fix in 48
+function clock(item) {
+  if (item.status === "fixed") return { text: "Fixed in " + long(hoursBetween(item.sent_at, item.fixed_at)), late: false };
+  const left = (item.status === "new" ? REPLY_HOURS : FIX_HOURS) - age(item);
+  const what = item.status === "new" ? "Reply" : "Fix";
+  return left < 0 ? { text: what + " is " + long(-left) + " late", late: true } : { text: what + " in " + long(left), late: false };
+}
+
+const title = item => !item.problems.length ? "Question or comment"
+  : item.problems[0].problem + (item.problems.length > 1 ? " and " + (item.problems.length - 1) + " more" : "");
+
+function showList() {
+  const hours = Number($("when").value), status = $("status").value;
+  const shown = items.filter(i => (!hours || age(i) <= hours) && (status === "all" || i.status === status));
+  if ($("order").value === "risk") shown.sort((a, b) => b.risk - a.risk);
+  $("list").replaceChildren(...shown.map(item => {
+    const button = make("button", "item");
+    button.setAttribute("aria-current", item.comment_id === openId);
+    const top = make("div", "line"), time = clock(item);
+    top.append(make("b", "", title(item)), make("span", time.late ? "time late" : "time", time.text));
+    button.append(top, make("div", "who", item.business_name + ", " + item.contact_name));
+    button.onclick = () => {
+      openId = item.comment_id;
+      showList();
+      showDetail(item);
+      if (innerWidth <= 860) $("detail").scrollIntoView();
+    };
+    return button;
+  }));
+  if (!shown.length) $("list").append(make("p", "soft item", "Nothing here with these filters."));
+  const waiting = items.filter(i => i.status === "new"), late = items.filter(i => clock(i).late);
+  $("summary").textContent = waiting.length + " waiting for a reply" + (late.length ? ", " + late.length + " late" : "");
+  const checked = items.filter(i => i.checked), right = checked.filter(i => i.claude_right);
+  $("score").textContent = checked.length
+    ? "You checked " + checked.length + " of " + items.length + ". Claude was right in " + right.length + "."
+    : "You haven't checked any of Claude's choices yet.";
+}
+
+async function load() {
+  items = await ask("/api/inbox");
+  showList();
+}
+
+function showHead(box, item) {
+  const time = clock(item), line = make("div", "line"), who = make("div");
+  const sent = new Date(item.sent_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" });
+  const status = { new: "", answered: "Answered. ", fixed: "" }[item.status];
+  const last = make("p", time.late ? "time late" : "time", status + time.text);
+  last.setAttribute("role", "status");
+  who.append(make("h2", "", item.business_name),
+    make("p", "soft small", item.contact_name + ", " + item.email + ", " + item.phone),
+    make("p", "soft small", item.plan + " plan, $" + item.monthly_price + " a month. Sent " + sent));
+  const side = make("div", "right");
+  side.append(last);
+  if (item.status !== "fixed") {
+    const fixed = make("button", "link-button small", "Mark as fixed");
+    fixed.onclick = async () => {
+      fixed.disabled = true;
+      try { await ask("/api/comments/" + item.comment_id + "/fixed", {}); await refresh(box, item); }
+      catch { fixed.disabled = false; last.textContent = "It wasn't saved. Try again."; }
+    };
+    side.append(fixed);
+  }
+  line.append(who, side);
+  box.replaceChildren(line);
+}
+
+// Updates the top part only, so text you are editing below is not lost
+async function refresh(box, item) {
+  await load();
+  const now = items.find(i => i.comment_id === item.comment_id);
+  if (openId === item.comment_id) showHead(box, now);
+}
+
+function showDetail(item) {
+  const head = make("div");
+  showHead(head, item);
+  const why = make("div", "why");
+  for (const p of item.problems) {
+    const line = make("div");
+    line.append(make("h3", "", p.problem));
+    line.append(make("p", "soft small", p.topic + ". Goes to " + p.team + "." +
+      (p.customers ? " " + p.canceled + " of " + p.customers + " other customers with this problem canceled." : "")));
+    why.append(line);
+  }
+  if (!item.problems.length) why.append(make("h3", "", "A question, not a complaint"));
+  const check = make("div", "check");
+  showCheck(check, item);
+  why.append(check);
+  $("detail").replaceChildren(head, make("p", "quote", item.comment_text), why);
+  if (item.messages.length) $("detail").append(makeTabs(item.messages.map(m => {
+    const panel = make("div");
+    panel.append(showMessage(m, item, head));
+    return { name: m.send_to === "customer" ? "Reply to customer" : "Note to " + m.team, panel };
+  })));
+  if (!item.messages.length) {
+    const again = make("button", "main-button", "Sort it and write the drafts");
+    again.onclick = async () => {
+      again.disabled = true;
+      again.textContent = "Claude is reading it";
+      try {
+        await ask("/api/comments/" + item.comment_id + "/process", {});
+        await load();
+        if (openId === item.comment_id) showDetail(items.find(i => i.comment_id === item.comment_id));
+      } catch { again.disabled = false; again.textContent = "It didn't work. Try again"; }
+    };
+    $("detail").append(make("p", "", "This comment has no drafts yet."), again);
+  }
+}
+
+// Was Claude right? One button to say yes, one to change it
+function showCheck(box, item) {
+  const status = make("p");
+  status.setAttribute("role", "status");
+  const save = async (ids, message) => {
+    box.querySelectorAll("button, select").forEach(b => b.disabled = true);
+    status.textContent = message;
+    try {
+      await ask("/api/comments/" + item.comment_id + "/check", { problem_ids: ids });
+      await load();
+      if (openId === item.comment_id) showDetail(items.find(i => i.comment_id === item.comment_id));
+    } catch {
+      box.querySelectorAll("button, select").forEach(b => b.disabled = false);
+      status.textContent = "It wasn't saved. Try again.";
+    }
+  };
+  const change = make("button", "link-button", "Change it");
+  change.onclick = () => showChoices(box, item, save, status);
+  if (item.checked) {
+    box.replaceChildren(make("span", "soft", item.claude_right ? "You checked this. Claude was right." : "You corrected this one."), change);
+    return;
+  }
+  const yes = make("button", "link-button", "Yes");
+  yes.onclick = async () => {
+    // Only the check is saved, so text you are editing below is not lost
+    yes.disabled = change.disabled = true;
+    try {
+      await ask("/api/comments/" + item.comment_id + "/check", { problem_ids: item.problems.map(p => p.problem_id) });
+      await load();
+      showCheck(box, items.find(i => i.comment_id === item.comment_id));
+    } catch { yes.disabled = change.disabled = false; status.textContent = "It wasn't saved. Try again."; }
+  };
+  box.replaceChildren(make("span", "soft", "Is this the right problem?"), yes, change, status);
+}
+
+function showChoices(box, item, save, status) {
+  const selects = [...item.problems, null].map((current, n) => {
+    const select = make("select");
+    const none = make("option", "", n === 0 ? "No problem, just a question or comment" : "Nothing else");
+    none.value = "";
+    select.append(none);
+    for (const topic of new Set(allProblems.map(p => p.topic))) {
+      const group = make("optgroup");
+      group.label = topic;
+      for (const p of allProblems.filter(p => p.topic === topic)) {
+        const option = make("option", "", p.problem);
+        option.value = p.problem_id;
+        group.append(option);
+      }
+      select.append(group);
+    }
+    select.value = current ? current.problem_id : "";
+    const label = make("label", "", n === 0 ? "Problem" : "Another problem");
+    label.append(select);
+    return label;
+  });
+  const done = make("button", "main-button", "Save"), cancel = make("button", "plain-button", "Cancel");
+  done.onclick = () => save(
+    [...new Set([...box.querySelectorAll("select")].map(s => s.value).filter(Boolean).map(Number))],
+    "Saving. In the real app, Claude would write the drafts again.");
+  cancel.onclick = () => showCheck(box, item);
+  const buttons = make("div", "buttons"), form = make("div");
+  buttons.append(done, cancel);
+  form.append(...selects, buttons, status);
+  form.style.width = "100%";
+  status.textContent = "";
+  box.replaceChildren(form);
+}
+
+// The Salesforce case of a note to a team: a link to it, or a button to open it
+function showCase(m) {
+  const box = make("div");
+  if (m.send_to !== "team") return box;
+  if (m.case_id) {
+    const link = make("a", "link", "See an example of the case in Salesforce");
+    link.href = "images/salesforce-case.png";
+    link.target = "_blank";
+    box.append(link);
+    return box;
+  }
+  const open = make("button", "plain-button", "Open the case"), note = make("p", "", "There is no Salesforce case for this note yet.");
+  note.setAttribute("role", "status");
+  open.onclick = async () => {
+    open.disabled = true;
+    note.className = "";
+    note.textContent = "Opening the case";
+    try {
+      const saved = await ask("/api/messages/" + m.message_id + "/case", {});
+      if (!saved.case_id) throw new Error();
+      box.replaceWith(showCase({ ...m, ...saved }));
+      await load();
+    } catch {
+      note.className = "warning";
+      note.textContent = "The case wasn't opened. Check that n8n is running, then try again.";
+      open.disabled = false;
+    }
+  };
+  box.append(note, open);
+  return box;
+}
+
+function showMessage(m, item, head) {
+  const box = make("div"), customer = m.send_to === "customer";
+  box.append(make("p", "soft small", "To " + (customer ? item.contact_name : m.person) + ", " + m.email));
+  if (m.status !== "draft") {
+    box.append(make("h3", "", m.subject), make("div", "text", m.body));
+    if (m.status === "sent") {
+      const when = new Date(m.sent_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" });
+      const sent = make("div", "sent");
+      sent.append(make("p", "soft small", "Sent " + when + ". This is the online demo, so nothing was really sent."), showCase(m));
+      box.append(sent);
+      return box;
+    }
+    const send = make("button", "main-button", "Send now");
+    const note = make("p", "warning", "Approved, but it wasn't sent. Check that n8n is running, then press Send now.");
+    note.setAttribute("role", "status");
+    send.onclick = async () => {
+      send.disabled = true;
+      note.textContent = "Sending";
+      try {
+        const saved = await ask("/api/messages/" + m.message_id + "/send", {});
+        box.replaceWith(showMessage({ ...m, ...saved }, item, head));
+        await refresh(head, item);
+      } catch { note.textContent = "It wasn't sent. Refresh the page and try again."; send.disabled = false; }
+    };
+    box.append(note, send, showCase(m));
+    return box;
+  }
+  const subject = make("input"), body = make("textarea");
+  subject.value = m.subject; subject.maxLength = 200;
+  body.value = m.body; body.maxLength = 5000;
+  const l1 = make("label", "", "Subject"), l2 = make("label", "", "Message");
+  l1.append(subject); l2.append(body);
+  const approve = make("button", "main-button", "Approve and send"), problem = make("p", "warning");
+  approve.onclick = async () => {
+    problem.textContent = "";
+    if (!subject.value.trim() || !body.value.trim()) { problem.textContent = "Write a subject and a message first."; return; }
+    approve.disabled = true;
+    approve.textContent = "Sending";
+    try {
+      const saved = await ask("/api/messages/" + m.message_id + "/approve", { subject: subject.value, body: body.value });
+      box.replaceWith(showMessage({ ...m, ...saved }, item, head));
+      await refresh(head, item);
+    } catch { approve.disabled = false; approve.textContent = "Approve and send"; problem.textContent = "It wasn't saved. Refresh the page and try again."; }
+  };
+  const buttons = make("div", "buttons");
+  buttons.append(approve);
+  if (!customer) buttons.append(make("span", "soft small", "This also opens a case in Salesforce."));
+  box.append(l1, l2, buttons, problem);
+  return box;
+}
+
+for (const id of ["when", "status", "order"]) $(id).onchange = showList;
+
+$("new-button").onclick = () => {
+  $("new").hidden = !$("new").hidden;
+  $("new-button").setAttribute("aria-expanded", !$("new").hidden);
+};
+
+$("new").onsubmit = async event => {
+  event.preventDefault();
+  const button = event.target.querySelector("button"), status = $("new-status");
+  button.disabled = true;
+  status.textContent = "Claude is reading it and writing the drafts.";
+  try {
+    const done = await ask("/api/comments", { customer_id: Number($("customer").value), text: $("text").value });
+    status.textContent = "Ready in " + Math.round(done.seconds) + " seconds.";
+    $("text").value = "";
+    openId = done.comment_id;
+    await load();
+    showDetail(items.find(i => i.comment_id === openId));
+  } catch {
+    status.textContent = "Claude didn't finish. If the complaint is in the list, open it to try again.";
+    load().catch(() => {});
+  }
+  button.disabled = false;
+};
+
+async function start() {
+  try {
+    allProblems = await ask("/api/problems");
+    await load();
+    const first = $("list").querySelector("button");
+    if (first && innerWidth > 860) first.click();
+    for (const c of await ask("/api/customers")) {
+      const option = make("option", "", c.business_name + " (" + c.contact_name + ")");
+      option.value = c.customer_id;
+      $("customer").append(option);
+    }
+  } catch {
+    $("summary").textContent = "The inbox didn't load. Check that app.py is running, then refresh the page.";
+    return;
+  }
+  setInterval(() => load().catch(() => {}), 30000);
+}
+start();
+</script>
+</body>
+</html>

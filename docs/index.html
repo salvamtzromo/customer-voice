@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard | Customer Voice</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<nav class="menu"><div class="wrap">
+  <strong>Customer Voice</strong><a href="./" aria-current="page">Dashboard</a><a href="inbox.html">Inbox</a>
+  <span class="demo">Online demo with made-up data. Nothing is sent</span>
+</div></nav>
+
+<header class="answer"><div class="wrap">
+  <div class="top">
+    <div><h1 id="title">Loading</h1><p id="why"></p><p id="loud"></p></div>
+    <div class="dots" id="dots"></div>
+  </div>
+  <div class="facts" id="facts"></div>
+</div></header>
+
+<main class="wrap">
+  <div class="table-top">
+    <div><h2>What customers complain about</h2><p class="soft">Open a topic to see the problems inside it and who you can still save.</p></div>
+    <div class="sort" role="group" aria-label="Sort topics">
+      <button data-sort="percent" aria-pressed="true">Most canceled</button>
+      <button data-sort="lost_per_month" aria-pressed="false">Most money</button>
+      <button data-sort="customers" aria-pressed="false">Most complaints</button>
+    </div>
+  </div>
+  <div class="table">
+    <div class="cols head"><span>Topic</span><span class="right">Customers</span><span>Canceled</span><span class="right">Lost per month</span><span class="right">Still paying</span></div>
+    <div id="rows"></div>
+  </div>
+  <section id="tasks" hidden><div class="table-top"><h2>Approved tasks</h2></div><ul id="task-list"></ul></section>
+  <footer>The answer at the top only counts topics with 30 or more customers. Customers with a problem canceled more often, but that doesn't prove the problem is why. One customer can have several problems, so don't add rows together.</footer>
+</main>
+
+<script src="static/common.js"></script>
+<script src="static/demo.js"></script>
+<script>
+const SMALL_GROUP = 30;
+let data, money = [], tasks = [];
+
+// 100 dots, one for each percent
+function dotGrid(percent, text) {
+  const box = make("div"), grid = make("div", "grid");
+  grid.setAttribute("aria-hidden", "true");
+  for (let i = 0; i < 100; i++) grid.append(make("i", i < percent ? "gone" : ""));
+  box.append(make("b", "", percent + "% canceled"), make("span", "", text), grid);
+  return box;
+}
+
+function fact(number, text) {
+  const box = make("div");
+  box.append(make("b", "num", number), make("span", "", text));
+  return box;
+}
+
+function makeRow(topic) {
+  const row = make("div", "row"), button = make("button", "cols"), name = make("span", "name", topic.topic);
+  row.dataset.topic = topic.topic;
+  button.setAttribute("aria-expanded", "false");
+  if (topic.topic === data.fix_first.topic) {
+    row.classList.add("first");
+    name.append(make("span", "tag", "Fix first"));
+  }
+  if (topic.customers < SMALL_GROUP) name.append(make("span", "tag quiet", "Small group"));
+  if (tasks.some(t => t.topic === topic.topic)) name.append(make("span", "tag quiet", "Task approved"));
+  const track = make("span", "track"), fill = make("i");
+  fill.style.width = topic.percent / Math.max(...data.topics.map(t => t.percent)) * 70 + "%";
+  track.append(fill, make("span", "num", topic.percent + "%"));
+  const cell = (text, label) => { const c = make("span", "right num", text); c.dataset.label = label; return c; };
+  button.append(name, cell(topic.customers, "customers"), track,
+    cell(dollars(topic.lost_per_month), "lost per month"), cell(dollars(topic.still_paying), "still paying"));
+  button.onclick = () => openTopic(row, button, topic);
+  row.append(button);
+  return row;
+}
+
+async function openTopic(row, button, topic) {
+  const old = row.querySelector(".inside");
+  if (old) {
+    old.hidden = !old.hidden;
+    button.setAttribute("aria-expanded", !old.hidden);
+    return;
+  }
+  button.setAttribute("aria-expanded", "true");
+  const box = make("div", "inside", "Loading");
+  row.append(box);
+  try {
+    const comments = await ask("/api/comments?topic=" + encodeURIComponent(topic.topic));
+    const problems = money.filter(p => p.topic === topic.topic);
+    const problemsBox = make("div"), commentsBox = make("div"), taskBox = make("div");
+    showProblems(problemsBox, problems);
+    showComments(commentsBox, topic, comments, 5);
+    showDraftButton(taskBox, topic, comments);
+    box.replaceChildren(makeTabs([
+      { name: "Problems", note: problems.length, panel: problemsBox },
+      { name: "Comments", note: comments.length, panel: commentsBox },
+      ...(saved.drafts[topic.topic] ? [{ name: "Write a task", panel: taskBox }] : [])
+    ]));
+  } catch {
+    box.remove();
+    button.setAttribute("aria-expanded", "false");
+    alertBelow(row, "This topic didn't load. Refresh the page and try again.");
+  }
+}
+
+function alertBelow(row, text) {
+  row.querySelector(".warning")?.remove();
+  row.append(make("p", "warning inside-warning", text));
+}
+
+function showProblems(box, problems) {
+  if (!problems.length) { box.append(make("p", "soft", "No specific problems here.")); return; }
+  const head = make("div", "problem-row problem-head");
+  head.append(make("span", "", "Problem"), make("span", "right", "Canceled"), make("span", "right", "Lost per month"), make("span", "right", "Still paying"));
+  box.append(head);
+  for (const p of problems) {
+    const line = make("button", "problem-row"), place = make("div");
+    line.setAttribute("aria-expanded", "false");
+    const cell = (text, label) => { const c = make("span", "right num", text); c.dataset.label = label; return c; };
+    line.append(make("span", "p-name", p.problem), cell(p.canceled + " of " + p.customers, "canceled"),
+      cell(dollars(p.lost_per_month), "lost per month"), cell(dollars(p.still_paying), "still paying"));
+    line.onclick = async () => {
+      const open = line.getAttribute("aria-expanded") === "true";
+      line.setAttribute("aria-expanded", !open);
+      if (open) { place.hidden = true; return; }
+      place.hidden = false;
+      if (place.childElementCount) return;
+      try { place.replaceChildren(customersToSave(await ask("/api/problems/" + p.problem_id + "/customers"))); }
+      catch { line.setAttribute("aria-expanded", "false"); place.replaceChildren(); alertBelow(box, "The customers didn't load. Try again."); }
+    };
+    box.append(line, place);
+  }
+}
+
+// Who had the problem and is still here
+function customersToSave(customers) {
+  const box = make("div", "people"), list = make("ul");
+  box.append(make("h3", "", customers.length ? people(customers.length) + " you can still save" : "Everyone who had this problem canceled"));
+  for (const c of customers) {
+    const item = make("li"), top = make("div", "line");
+    top.append(make("span", "name", c.business_name), make("span", "num soft", dollars(c.monthly_price) + " a month"));
+    item.append(top, make("div", "", c.comment_text), make("div", "soft small", c.contact_name + ", " + c.email + ", " + c.phone));
+    list.append(item);
+  }
+  box.append(list);
+  return box;
+}
+
+function showComments(box, topic, comments, howMany) {
+  const list = make("ul", "comments");
+  for (const c of comments.slice(0, howMany)) {
+    const item = make("li", "", c.comment_text), who = make("div", "soft small", c.business_name + ", " + c.plan + " plan. ");
+    who.append(make("span", c.canceled ? "warning" : "", c.canceled ? "Canceled" : "Still a customer"));
+    item.append(who);
+    list.append(item);
+  }
+  box.replaceChildren(make("p", "soft", "Customers who canceled are first."), list);
+  if (comments.length > howMany) {
+    const more = make("button", "link-button", "Show all " + comments.length + " comments");
+    more.onclick = () => showComments(box, topic, comments, comments.length);
+    box.append(more);
+  }
+}
+
+// Step 1: the button that asks Claude for a draft
+function showDraftButton(box, topic, comments, problem) {
+  const button = make("button", "main-button", "Write a draft");
+  button.onclick = async () => {
+    button.disabled = true;
+    button.textContent = "Claude is reading " + comments.length + " comments";
+    try { showDraft(box, topic, comments, await ask("/api/draft", { topic: topic.topic })); }
+    catch { showDraftButton(box, topic, comments, "Claude didn't write the draft. Try again."); }
+  };
+  const buttons = make("div", "buttons");
+  buttons.append(button);
+  box.replaceChildren(make("p", "soft", "Claude reads the comments and writes what to fix. Nothing is saved until you approve it."), buttons);
+  if (problem) box.append(make("p", "warning", problem));
+}
+
+// Step 2: the draft, which a person can change, approve or delete
+function showDraft(box, topic, comments, draft) {
+  const form = make("form"), title = make("input"), details = make("textarea");
+  title.maxLength = 200; title.required = true; title.value = draft.title;
+  details.maxLength = 2000; details.required = true; details.value = draft.details;
+  const l1 = make("label", "", "What to fix"), l2 = make("label", "", "Details");
+  l1.append(title); l2.append(details);
+  const proof = make("div", "proof");
+  for (const c of comments.filter(c => draft.comment_ids.includes(c.comment_id))) {
+    const line = make("label"), check = make("input");
+    check.type = "checkbox"; check.checked = true; check.value = c.comment_id;
+    line.append(check, make("span", "", c.comment_text));
+    proof.append(line);
+  }
+  const checked = () => [...proof.querySelectorAll("input:checked")].map(i => Number(i.value));
+  const count = make("label");
+  proof.onchange = () => count.textContent = "Based on " + checked().length + " of " + comments.length + " comments. Uncheck any that don't fit.";
+  proof.onchange();
+  const approve = make("button", "main-button", "Approve"), remove = make("button", "plain-button", "Delete draft");
+  remove.type = "button";
+  remove.onclick = () => showDraftButton(box, topic, comments);
+  const buttons = make("div", "buttons"), problem = make("p", "warning");
+  buttons.append(approve, remove);
+  form.onsubmit = async event => {
+    event.preventDefault();
+    problem.textContent = "";
+    if (!checked().length) { problem.textContent = "Keep at least one comment checked."; return; }
+    approve.disabled = true;
+    try {
+      const saved = await ask("/api/tasks", { topic: topic.topic, title: title.value, details: details.value, comment_ids: checked() });
+      tasks.unshift(saved);
+      showTasks();
+      const done = make("p", "", "Approved: " + saved.title);
+      done.setAttribute("role", "status");
+      box.replaceChildren(done);
+    } catch { approve.disabled = false; problem.textContent = "The task wasn't saved. Try again."; }
+  };
+  form.append(l1, l2, count, proof, buttons, problem);
+  box.replaceChildren(form);
+}
+
+function showTasks() {
+  $("tasks").hidden = !tasks.length;
+  $("task-list").replaceChildren(...tasks.map(t => {
+    const task = make("li");
+    const day = new Date(t.approved_at).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+    task.append(make("h3", "", t.title), make("p", "", t.details),
+      make("p", "soft small", t.topic + ", approved " + day + ". Based on " + t.comment_ids.length + " comments. When approved, " +
+        t.percent_before + "% of the " + t.customers_before + " customers who complained had canceled."));
+    return task;
+  }));
+}
+
+document.querySelectorAll(".sort button").forEach(button => {
+  button.onclick = () => {
+    if (!data) return;
+    document.querySelectorAll(".sort button").forEach(b => b.setAttribute("aria-pressed", b === button));
+    const value = row => data.topics.find(t => t.topic === row.dataset.topic)[button.dataset.sort];
+    [...$("rows").children].sort((a, b) => value(b) - value(a)).forEach(row => $("rows").append(row));
+  };
+});
+
+async function start() {
+  try {
+    [data, tasks, money] = await Promise.all([ask("/api/topics"), ask("/api/tasks"), ask("/api/money")]);
+  } catch {
+    $("title").textContent = "The data didn't load";
+    $("why").textContent = "Check that app.py is running, then refresh the page.";
+    return;
+  }
+  const first = data.fix_first, loud = data.loudest, all = data.totals;
+  $("title").textContent = "Fix " + first.topic.toLowerCase() + " first";
+  $("why").textContent = "Customers who complain about " + first.topic.toLowerCase() + " cancel far more than anyone else.";
+  if (loud.topic !== first.topic)
+    $("loud").textContent = "You hear more about " + loud.topic.toLowerCase() + ", but only " + loud.percent + "% of those customers canceled.";
+  $("dots").append(dotGrid(first.percent, "complained about " + first.topic.toLowerCase()), dotGrid(data.no_complaints.percent, "had no complaints"));
+  $("facts").append(
+    fact(all.canceled + " of " + all.customers, "customers canceled"),
+    fact(dollars(all.lost_per_month), "a month lost with them"),
+    fact(dollars(all.can_save_money), "a month still at risk, from " + all.can_save + " customers who complained and stayed"));
+  $("rows").replaceChildren(...data.topics.map(makeRow));
+  showTasks();
+}
+start();
+</script>
+</body>
+</html>

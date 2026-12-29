@@ -6,6 +6,8 @@ The most common complaint isn't always the one that costs the most. In this demo
 
 The company, customers and comments are all made up. No real person's data is used.
 
+**[Try the online demo](https://salvamtzromo.github.io/customer-voice/)**. It uses a saved copy of the data, so you can click everything and nothing is really sent.
+
 ![The dashboard says to fix setup first: 58% of customers who complained about it canceled, against 4% with no complaints](images/dashboard.png)
 
 ## What it does
@@ -85,7 +87,7 @@ I didn't want to say "the AI works" without checking, so I made an answer key be
 - **The comments were written by AI.** Real customers are messier, so I'd expect a lower score with real comments
 - **The 95% is for topics and feelings.** I haven't measured the 56 smaller problems the same way
 - **It doesn't prove why customers leave.** It shows that customers with a problem left more often
-- **It runs on my computer.** This repo has the code, but not the steps to set up the database yet
+- **The full app runs on my computer.** The online demo doesn't call Claude, n8n or Salesforce. This repo has the code, but not the steps to set up the database yet
 
 ## Tools
 
@@ -106,6 +108,7 @@ I didn't want to say "the AI works" without checking, so I made an answer key be
 | `inbox.py` | The instructions for Claude and how each complaint is handled |
 | `page.html`, `inbox.html`, `static/` | The two screens and their style |
 | `n8n/` | The two workflows |
+| `make_demo.py`, `docs/` | Makes the online demo from the real app |
 | `plan.csv`, `hard_test.csv` | The answer key and the hard comments |
 | `data_and_tests.ipynb` | How I made the data, tested the AI and built the list of problems |
 | `problems.csv` | The first draft of that list |
